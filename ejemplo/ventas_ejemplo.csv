@@ -1,0 +1,1770 @@
+fecha,vendedor,producto,cantidad,precio_unitario
+2025-01-01,Ana,Lápiz HB (caja),6,41.49
+2025-01-01,Jorge,Tijeras,1,28.38
+2025-01-01,Ana,Cuaderno profesional,5,37.52
+2025-01-01,Jorge,Pluma azul (caja),2,56.21
+2025-01-01,Ana,Folder carta,2,5.95
+2025-01-01,Luis,Colores 24 pzas,2,64.82
+2025-01-01,Ana,Hojas blancas (500),4,94.71
+2025-01-02,Marcela,Cuaderno profesional,1,39.44
+2025-01-02,Jorge,Tijeras,1,28.36
+2025-01-02,Marcela,Folder carta,5,6.22
+2025-01-02,Luis,Pluma azul (caja),3,53.66
+2025-01-02,Ana,Engrapadora,4,88.27
+2025-01-02,Marcela,Lápiz HB (caja),2,42.88
+2025-01-02,Marcela,Marcatextos,6,17.76
+2025-01-03,Luis,Mochila escolar,2,255.76
+2025-01-03,Luis,Folder carta,6,5.95
+2025-01-03,Ana,Marcatextos,2,18.57
+2025-01-03,Jorge,Pegamento en barra,3,15.52
+2025-01-03,Marcela,Cuaderno profesional,2,39.64
+2025-01-03,Jorge,Colores 24 pzas,2,65.11
+2025-01-03,Marcela,Lápiz HB (caja),6,41.57
+2025-01-03,Jorge,Calculadora básica,3,125.02
+2025-01-03,Jorge,Pluma azul (caja),1,57.74
+2025-01-03,Luis,Tijeras,6,29.09
+2025-01-04,Ana,Pluma azul (caja),4,56.34
+2025-01-04,Marcela,Marcatextos,5,18.89
+2025-01-04,Ana,Pegamento en barra,6,14.56
+2025-01-04,Marcela,Hojas blancas (500),1,97.86
+2025-01-04,Ana,Lápiz HB (caja),6,41.27
+2025-01-04,Luis,Pegamento en barra,5,14.87
+2025-01-06,Luis,Lápiz HB (caja),2,42.89
+2025-01-06,Ana,Marcatextos,5,17.69
+2025-01-06,Marcela,Marcatextos,3,17.49
+2025-01-06,Ana,Pluma azul (caja),1,54.41
+2025-01-06,Luis,Tijeras,2,28.99
+2025-01-06,Luis,Colores 24 pzas,3,67.97
+2025-01-06,Luis,Folder carta,5,6.11
+2025-01-06,Marcela,Tijeras,4,28.71
+2025-01-06,Jorge,Engrapadora,5,86.87
+2025-01-06,Ana,Folder carta,3,5.94
+2025-01-06,Luis,Cuaderno profesional,1,38.54
+2025-01-07,Luis,Cuaderno profesional,1,38.78
+2025-01-07,Ana,Hojas blancas (500),5,98.68
+2025-01-07,Luis,Pluma azul (caja),5,56.29
+2025-01-07,Jorge,Pluma azul (caja),2,57.47
+2025-01-07,Luis,Tijeras,1,28.97
+2025-01-08,Ana,Folder carta,6,6.04
+2025-01-08,Ana,Colores 24 pzas,4,66.41
+2025-01-08,Ana,Tijeras,2,28.95
+2025-01-08,Luis,Pluma azul (caja),4,55.71
+2025-01-08,Ana,Pluma azul (caja),4,55.39
+2025-01-08,Ana,Pegamento en barra,1,15.58
+2025-01-08,Ana,Colores 24 pzas,1,65.86
+2025-01-08,Luis,Hojas blancas (500),4,98.6
+2025-01-08,Jorge,Folder carta,1,5.92
+2025-01-09,Jorge,Pluma azul (caja),3,53.36
+2025-01-09,Marcela,Hojas blancas (500),4,98.12
+2025-01-09,Jorge,Colores 24 pzas,2,66.85
+2025-01-09,Ana,Pluma azul (caja),5,54.31
+2025-01-09,Marcela,Tijeras,1,27.3
+2025-01-09,Luis,Cuaderno profesional,1,38.31
+2025-01-09,Luis,Engrapadora,1,82.99
+2025-01-09,Luis,Calculadora básica,4,122.88
+2025-01-09,Luis,Cuaderno profesional,5,39.57
+2025-01-10,Marcela,Folder carta,3,6.1
+2025-01-10,Luis,Pluma azul (caja),3,56.5
+2025-01-10,Marcela,Marcatextos,4,18.43
+2025-01-10,Ana,Lápiz HB (caja),1,43.27
+2025-01-10,Ana,Folder carta,1,6.3
+2025-01-11,Luis,Folder carta,3,6.06
+2025-01-11,Marcela,Hojas blancas (500),3,98.83
+2025-01-11,Marcela,Pluma azul (caja),5,57.02
+2025-01-11,Ana,Engrapadora,6,87.94
+2025-01-11,Ana,Pegamento en barra,2,14.91
+2025-01-11,Luis,Lápiz HB (caja),3,43.73
+2025-01-13,Marcela,Marcatextos,5,18.45
+2025-01-13,Ana,Folder carta,1,6.25
+2025-01-13,Ana,Mochila escolar,1,269.45
+2025-01-13,Marcela,Marcatextos,2,17.65
+2025-01-13,Jorge,Tijeras,5,28.4
+2025-01-13,Luis,Cuaderno profesional,5,37.09
+2025-01-13,Luis,Cuaderno profesional,4,37.98
+2025-01-14,Ana,Pluma azul (caja),3,54.71
+2025-01-14,Ana,Pluma azul (caja),3,54.45
+2025-01-14,Jorge,Tijeras,5,29.14
+2025-01-14,Luis,Tijeras,2,29.23
+2025-01-14,Jorge,Engrapadora,1,87.96
+2025-01-14,Jorge,Pluma azul (caja),6,57.42
+2025-01-14,Marcela,Pegamento en barra,2,15.52
+2025-01-14,Ana,Tijeras,4,27.4
+2025-01-14,Jorge,Pluma azul (caja),3,56.94
+2025-01-15,Luis,Pluma azul (caja),4,53.45
+2025-01-15,Marcela,Marcatextos,3,18.7
+2025-01-15,Marcela,Colores 24 pzas,1,65.13
+2025-01-15,Luis,Cuaderno profesional,5,39.81
+2025-01-15,Ana,Engrapadora,5,84.26
+2025-01-15,Marcela,Folder carta,4,6.17
+2025-01-16,Jorge,Mochila escolar,5,262.84
+2025-01-16,Jorge,Pluma azul (caja),1,53.55
+2025-01-16,Luis,Folder carta,3,6.21
+2025-01-16,Marcela,Folder carta,5,6.28
+2025-01-16,Marcela,Lápiz HB (caja),5,43.59
+2025-01-16,Jorge,Lápiz HB (caja),6,42.11
+2025-01-16,Jorge,Lápiz HB (caja),6,41.17
+2025-01-16,Luis,Hojas blancas (500),5,97.3
+2025-01-16,Ana,Calculadora básica,3,120.3
+2025-01-16,Marcela,Lápiz HB (caja),4,42.18
+2025-01-16,Jorge,Folder carta,6,6.14
+2025-01-17,Marcela,Folder carta,1,6.12
+2025-01-17,Marcela,Pegamento en barra,2,15.45
+2025-01-17,Ana,Pegamento en barra,2,14.73
+2025-01-17,Ana,Engrapadora,4,86.61
+2025-01-17,Luis,Folder carta,6,6.12
+2025-01-17,Luis,Colores 24 pzas,2,65.62
+2025-01-17,Ana,Colores 24 pzas,4,63.08
+2025-01-17,Jorge,Pluma azul (caja),1,56.89
+2025-01-18,Ana,Folder carta,4,6.26
+2025-01-18,Marcela,Pluma azul (caja),4,55.39
+2025-01-18,Jorge,Mochila escolar,5,267.16
+2025-01-18,Jorge,Folder carta,4,5.9
+2025-01-18,Marcela,Lápiz HB (caja),5,41.57
+2025-01-18,Jorge,Folder carta,1,5.93
+2025-01-18,Marcela,Colores 24 pzas,3,64.27
+2025-01-18,Luis,Hojas blancas (500),2,92.76
+2025-01-20,Marcela,Pluma azul (caja),5,55.18
+2025-01-20,Jorge,Folder carta,4,5.85
+2025-01-20,Ana,Hojas blancas (500),5,96.59
+2025-01-20,Marcela,Marcatextos,3,17.47
+2025-01-20,Jorge,Tijeras,5,29.07
+2025-01-20,Luis,Tijeras,4,28.38
+2025-01-20,Ana,Pluma azul (caja),4,55.27
+2025-01-21,Jorge,Marcatextos,6,18.44
+2025-01-21,Luis,Pluma azul (caja),5,55.41
+2025-01-21,Ana,Folder carta,1,6.26
+2025-01-21,Jorge,Colores 24 pzas,2,63.76
+2025-01-21,Luis,Cuaderno profesional,4,38.01
+2025-01-21,Jorge,Marcatextos,3,18.56
+2025-01-21,Marcela,Tijeras,1,29.02
+2025-01-21,Ana,Folder carta,3,6.18
+2025-01-22,Ana,Hojas blancas (500),2,92.46
+2025-01-22,Luis,Pluma azul (caja),2,53.44
+2025-01-22,Luis,Pluma azul (caja),4,56.3
+2025-01-22,Luis,Colores 24 pzas,5,67.04
+2025-01-22,Ana,Mochila escolar,2,267.76
+2025-01-22,Ana,Engrapadora,3,83.19
+2025-01-22,Jorge,Calculadora básica,4,125.12
+2025-01-22,Luis,Hojas blancas (500),1,93.66
+2025-01-23,Ana,Colores 24 pzas,5,64.62
+2025-01-23,Jorge,Tijeras,6,27.94
+2025-01-23,Marcela,Marcatextos,1,18.19
+2025-01-23,Ana,Pegamento en barra,4,15.54
+2025-01-23,Jorge,Engrapadora,6,86.77
+2025-01-23,Marcela,Pluma azul (caja),5,54.13
+2025-01-23,Jorge,Pegamento en barra,4,15.2
+2025-01-23,Marcela,Folder carta,3,6.17
+2025-01-24,Luis,Cuaderno profesional,4,39.54
+2025-01-24,Marcela,Calculadora básica,1,122.81
+2025-01-24,Jorge,Folder carta,2,5.98
+2025-01-24,Marcela,Marcatextos,5,17.83
+2025-01-24,Ana,Colores 24 pzas,5,64.49
+2025-01-24,Jorge,Hojas blancas (500),4,92.8
+2025-01-24,Jorge,Folder carta,6,5.94
+2025-01-24,Ana,Colores 24 pzas,1,65.38
+2025-01-24,Luis,Lápiz HB (caja),3,42.1
+2025-01-24,Marcela,Colores 24 pzas,4,64.97
+2025-01-25,Marcela,Engrapadora,6,86.19
+2025-01-25,Luis,Folder carta,1,5.97
+2025-01-25,Luis,Tijeras,2,27.87
+2025-01-25,Marcela,Pluma azul (caja),1,55.48
+2025-01-27,Luis,Marcatextos,3,17.9
+2025-01-27,Marcela,Cuaderno profesional,6,37.03
+2025-01-27,Jorge,Hojas blancas (500),1,97.0
+2025-01-27,Jorge,Pegamento en barra,4,15.24
+2025-01-27,Ana,Folder carta,3,5.91
+2025-01-27,Ana,Hojas blancas (500),4,95.78
+2025-01-27,Ana,Folder carta,2,6.1
+2025-01-27,Marcela,Pluma azul (caja),1,55.83
+2025-01-28,Jorge,Engrapadora,5,83.26
+2025-01-28,Jorge,Calculadora básica,4,122.34
+2025-01-28,Jorge,Hojas blancas (500),3,94.41
+2025-01-28,Ana,Calculadora básica,2,116.98
+2025-01-28,Ana,Mochila escolar,2,257.7
+2025-01-28,Luis,Pluma azul (caja),1,55.78
+2025-01-29,Marcela,Folder carta,6,5.84
+2025-01-29,Ana,Lápiz HB (caja),6,43.63
+2025-01-29,Luis,Pluma azul (caja),4,54.51
+2025-01-29,Luis,Cuaderno profesional,3,37.54
+2025-01-29,Luis,Pegamento en barra,3,14.64
+2025-01-30,Marcela,Calculadora básica,4,124.31
+2025-01-30,Jorge,Pluma azul (caja),3,56.38
+2025-01-30,Ana,Folder carta,5,6.06
+2025-01-30,Marcela,Cuaderno profesional,5,38.17
+2025-01-30,Ana,Lápiz HB (caja),6,41.05
+2025-01-30,Luis,Pegamento en barra,4,15.24
+2025-01-30,Marcela,Folder carta,2,6.03
+2025-01-30,Jorge,Engrapadora,1,85.41
+2025-01-30,Marcela,Folder carta,6,6.02
+2025-01-31,Jorge,Folder carta,5,6.06
+2025-01-31,Marcela,Cuaderno profesional,3,37.13
+2025-01-31,Ana,Cuaderno profesional,6,39.21
+2025-01-31,Ana,Pegamento en barra,2,15.1
+2025-01-31,Jorge,Folder carta,6,6.12
+2025-01-31,Marcela,Folder carta,5,5.84
+2025-01-31,Jorge,Pluma azul (caja),1,54.62
+2025-01-31,Luis,Cuaderno profesional,6,38.78
+2025-02-01,Jorge,Pluma azul (caja),1,55.77
+2025-02-01,Ana,Pluma azul (caja),4,57.05
+2025-02-01,Luis,Hojas blancas (500),4,97.07
+2025-02-01,Marcela,Hojas blancas (500),4,94.37
+2025-02-01,Luis,Pegamento en barra,4,15.73
+2025-02-03,Luis,Hojas blancas (500),1,96.01
+2025-02-03,Jorge,Lápiz HB (caja),3,43.39
+2025-02-03,Ana,Hojas blancas (500),3,96.01
+2025-02-03,Jorge,Tijeras,2,29.04
+2025-02-04,Marcela,Folder carta,5,6.05
+2025-02-04,Marcela,Tijeras,2,28.0
+2025-02-04,Jorge,Engrapadora,2,84.07
+2025-02-04,Marcela,Pegamento en barra,6,15.04
+2025-02-04,Jorge,Folder carta,4,6.26
+2025-02-05,Ana,Colores 24 pzas,2,63.84
+2025-02-05,Ana,Folder carta,4,6.1
+2025-02-05,Ana,Cuaderno profesional,6,39.63
+2025-02-05,Luis,Pluma azul (caja),1,57.18
+2025-02-05,Marcela,Folder carta,5,6.29
+2025-02-05,Marcela,Colores 24 pzas,6,66.43
+2025-02-05,Marcela,Pegamento en barra,6,15.01
+2025-02-06,Ana,Colores 24 pzas,5,67.0
+2025-02-06,Marcela,Cuaderno profesional,2,38.78
+2025-02-06,Ana,Tijeras,6,28.13
+2025-02-06,Luis,Colores 24 pzas,6,63.57
+2025-02-06,Marcela,Lápiz HB (caja),1,40.84
+2025-02-07,Luis,Pluma azul (caja),2,55.69
+2025-02-07,Jorge,Pluma azul (caja),5,56.03
+2025-02-07,Luis,Colores 24 pzas,2,65.64
+2025-02-07,Marcela,Folder carta,6,5.94
+2025-02-07,Marcela,Cuaderno profesional,6,39.31
+2025-02-08,Marcela,Folder carta,5,5.86
+2025-02-08,Marcela,Lápiz HB (caja),4,43.97
+2025-02-08,Jorge,Pegamento en barra,4,14.79
+2025-02-08,Marcela,Cuaderno profesional,5,38.02
+2025-02-08,Ana,Lápiz HB (caja),6,43.09
+2025-02-08,Ana,Marcatextos,5,17.47
+2025-02-10,Luis,Hojas blancas (500),5,98.05
+2025-02-10,Luis,Pegamento en barra,5,14.81
+2025-02-10,Luis,Lápiz HB (caja),6,43.28
+2025-02-10,Ana,Cuaderno profesional,3,38.77
+2025-02-10,Marcela,Tijeras,6,27.23
+2025-02-11,Marcela,Pluma azul (caja),6,57.35
+2025-02-11,Marcela,Folder carta,5,5.92
+2025-02-12,Jorge,Pluma azul (caja),3,57.37
+2025-02-12,Ana,Tijeras,4,27.92
+2025-02-12,Luis,Engrapadora,6,83.41
+2025-02-12,Marcela,Tijeras,1,29.36
+2025-02-13,Ana,Tijeras,4,27.19
+2025-02-13,Marcela,Marcatextos,5,18.54
+2025-02-13,Marcela,Marcatextos,1,18.38
+2025-02-13,Marcela,Colores 24 pzas,5,65.5
+2025-02-13,Jorge,Pluma azul (caja),6,53.63
+2025-02-14,Marcela,Pluma azul (caja),4,57.51
+2025-02-14,Luis,Cuaderno profesional,4,37.57
+2025-02-14,Jorge,Folder carta,5,6.14
+2025-02-14,Jorge,Tijeras,6,27.51
+2025-02-14,Jorge,Cuaderno profesional,3,38.35
+2025-02-15,Jorge,Cuaderno profesional,4,37.99
+2025-02-15,Ana,Hojas blancas (500),6,98.65
+2025-02-15,Marcela,Marcatextos,1,18.76
+2025-02-15,Ana,Marcatextos,4,17.73
+2025-02-15,Ana,Cuaderno profesional,1,37.5
+2025-02-15,Luis,Tijeras,5,27.71
+2025-02-17,Luis,Folder carta,3,6.1
+2025-02-17,Ana,Tijeras,3,28.93
+2025-02-17,Luis,Pegamento en barra,5,14.72
+2025-02-17,Ana,Lápiz HB (caja),2,41.33
+2025-02-17,Luis,Cuaderno profesional,5,39.26
+2025-02-17,Ana,Marcatextos,2,17.71
+2025-02-18,Ana,Tijeras,4,28.34
+2025-02-18,Ana,Folder carta,4,5.99
+2025-02-18,Ana,Folder carta,6,6.27
+2025-02-18,Marcela,Tijeras,4,29.1
+2025-02-18,Jorge,Colores 24 pzas,4,63.21
+2025-02-18,Jorge,Folder carta,1,5.87
+2025-02-18,Luis,Hojas blancas (500),1,94.6
+2025-02-19,Jorge,Calculadora básica,5,123.24
+2025-02-19,Jorge,Folder carta,1,6.04
+2025-02-19,Luis,Tijeras,4,27.42
+2025-02-19,Marcela,Folder carta,4,5.93
+2025-02-19,Marcela,Marcatextos,4,18.51
+2025-02-19,Luis,Lápiz HB (caja),6,41.6
+2025-02-20,Ana,Hojas blancas (500),1,92.66
+2025-02-20,Marcela,Folder carta,2,6.18
+2025-02-20,Marcela,Folder carta,6,6.1
+2025-02-20,Jorge,Pluma azul (caja),6,54.91
+2025-02-20,Marcela,Cuaderno profesional,3,37.73
+2025-02-20,Luis,Cuaderno profesional,6,38.4
+2025-02-21,Ana,Marcatextos,3,18.26
+2025-02-21,Ana,Calculadora básica,5,124.15
+2025-02-22,Marcela,Hojas blancas (500),1,98.45
+2025-02-22,Marcela,Pluma azul (caja),3,56.44
+2025-02-22,Luis,Marcatextos,5,17.72
+2025-02-22,Ana,Colores 24 pzas,1,63.41
+2025-02-22,Jorge,Tijeras,4,27.64
+2025-02-24,Ana,Tijeras,1,28.9
+2025-02-24,Ana,Pluma azul (caja),6,56.67
+2025-02-24,Jorge,Cuaderno profesional,4,38.21
+2025-02-24,Luis,Mochila escolar,5,260.82
+2025-02-25,Marcela,Cuaderno profesional,6,38.17
+2025-02-25,Marcela,Colores 24 pzas,1,65.58
+2025-02-25,Ana,Pluma azul (caja),1,57.68
+2025-02-25,Luis,Pluma azul (caja),3,57.51
+2025-02-25,Jorge,Lápiz HB (caja),6,41.14
+2025-02-25,Luis,Folder carta,5,5.88
+2025-02-26,Ana,Marcatextos,4,18.03
+2025-02-26,Marcela,Cuaderno profesional,5,39.66
+2025-02-26,Jorge,Folder carta,3,6.01
+2025-02-27,Marcela,Cuaderno profesional,2,36.92
+2025-02-27,Marcela,Pegamento en barra,1,15.29
+2025-02-27,Jorge,Folder carta,5,5.87
+2025-02-27,Marcela,Folder carta,6,5.86
+2025-02-28,Ana,Pluma azul (caja),5,55.6
+2025-02-28,Marcela,Folder carta,3,6.25
+2025-02-28,Luis,Tijeras,2,28.99
+2025-02-28,Luis,Cuaderno profesional,5,37.64
+2025-03-01,Ana,Pluma azul (caja),2,56.69
+2025-03-01,Jorge,Hojas blancas (500),5,96.92
+2025-03-01,Marcela,Tijeras,6,28.17
+2025-03-01,Jorge,Lápiz HB (caja),4,42.22
+2025-03-01,Ana,Mochila escolar,3,268.76
+2025-03-01,Jorge,Folder carta,1,5.97
+2025-03-03,Ana,Cuaderno profesional,5,39.49
+2025-03-03,Ana,Calculadora básica,4,120.09
+2025-03-03,Luis,Hojas blancas (500),3,96.49
+2025-03-03,Ana,Mochila escolar,4,262.63
+2025-03-03,Marcela,Cuaderno profesional,6,39.59
+2025-03-03,Ana,Cuaderno profesional,2,38.82
+2025-03-03,Luis,Colores 24 pzas,3,68.2
+2025-03-04,Jorge,Marcatextos,3,17.87
+2025-03-04,Marcela,Colores 24 pzas,1,63.32
+2025-03-04,Jorge,Marcatextos,3,18.26
+2025-03-04,Luis,Lápiz HB (caja),3,43.6
+2025-03-04,Marcela,Cuaderno profesional,3,38.88
+2025-03-04,Jorge,Engrapadora,2,87.2
+2025-03-05,Marcela,Lápiz HB (caja),2,42.01
+2025-03-05,Ana,Colores 24 pzas,6,67.36
+2025-03-06,Ana,Colores 24 pzas,3,65.69
+2025-03-06,Marcela,Lápiz HB (caja),4,43.94
+2025-03-06,Luis,Pluma azul (caja),1,57.75
+2025-03-07,Ana,Folder carta,6,6.08
+2025-03-07,Luis,Marcatextos,5,18.56
+2025-03-07,Luis,Marcatextos,6,17.69
+2025-03-07,Luis,Folder carta,4,6.02
+2025-03-08,Jorge,Mochila escolar,2,267.85
+2025-03-08,Jorge,Folder carta,2,5.97
+2025-03-08,Jorge,Marcatextos,4,18.82
+2025-03-08,Jorge,Tijeras,2,28.9
+2025-03-08,Luis,Pegamento en barra,3,15.51
+2025-03-08,Marcela,Cuaderno profesional,5,38.32
+2025-03-08,Ana,Hojas blancas (500),3,97.56
+2025-03-10,Jorge,Folder carta,1,6.07
+2025-03-10,Jorge,Hojas blancas (500),3,93.84
+2025-03-10,Jorge,Hojas blancas (500),5,95.3
+2025-03-10,Ana,Marcatextos,3,18.02
+2025-03-10,Ana,Pluma azul (caja),6,54.75
+2025-03-10,Luis,Colores 24 pzas,1,67.17
+2025-03-11,Luis,Lápiz HB (caja),6,43.53
+2025-03-11,Ana,Folder carta,1,6.12
+2025-03-11,Jorge,Lápiz HB (caja),1,43.55
+2025-03-11,Ana,Tijeras,1,27.69
+2025-03-11,Jorge,Pluma azul (caja),1,56.16
+2025-03-12,Luis,Calculadora básica,6,116.56
+2025-03-12,Marcela,Pluma azul (caja),2,55.24
+2025-03-12,Ana,Calculadora básica,5,118.2
+2025-03-12,Ana,Engrapadora,4,82.91
+2025-03-12,Jorge,Pegamento en barra,3,14.6
+2025-03-12,Ana,Lápiz HB (caja),3,40.79
+2025-03-12,Ana,Lápiz HB (caja),5,42.95
+2025-03-13,Ana,Tijeras,3,27.9
+2025-03-13,Luis,Folder carta,6,6.21
+2025-03-13,Luis,Folder carta,2,6.15
+2025-03-13,Jorge,Cuaderno profesional,1,39.22
+2025-03-13,Luis,Lápiz HB (caja),1,40.89
+2025-03-13,Jorge,Lápiz HB (caja),5,41.78
+2025-03-13,Luis,Folder carta,3,5.84
+2025-03-14,Ana,Pegamento en barra,3,14.95
+2025-03-14,Jorge,Folder carta,4,6.01
+2025-03-14,Jorge,Marcatextos,3,17.73
+2025-03-14,Ana,Hojas blancas (500),6,96.1
+2025-03-15,Luis,Folder carta,5,6.03
+2025-03-15,Marcela,Lápiz HB (caja),6,41.08
+2025-03-15,Jorge,Lápiz HB (caja),2,42.24
+2025-03-15,Ana,Colores 24 pzas,6,64.88
+2025-03-15,Jorge,Pegamento en barra,3,14.97
+2025-03-15,Ana,Mochila escolar,1,268.66
+2025-03-15,Luis,Colores 24 pzas,1,65.16
+2025-03-17,Ana,Tijeras,2,27.24
+2025-03-17,Jorge,Tijeras,5,27.98
+2025-03-17,Jorge,Cuaderno profesional,3,37.33
+2025-03-17,Luis,Marcatextos,5,18.56
+2025-03-17,Marcela,Marcatextos,2,17.91
+2025-03-17,Luis,Engrapadora,4,82.63
+2025-03-18,Ana,Folder carta,3,6.26
+2025-03-18,Luis,Tijeras,5,28.74
+2025-03-18,Jorge,Lápiz HB (caja),2,43.82
+2025-03-18,Jorge,Pluma azul (caja),2,57.1
+2025-03-18,Ana,Hojas blancas (500),6,95.53
+2025-03-18,Marcela,Engrapadora,6,89.16
+2025-03-19,Luis,Hojas blancas (500),3,98.62
+2025-03-19,Luis,Folder carta,2,5.88
+2025-03-19,Marcela,Pluma azul (caja),5,55.52
+2025-03-19,Luis,Calculadora básica,5,120.89
+2025-03-19,Jorge,Hojas blancas (500),6,92.65
+2025-03-19,Jorge,Colores 24 pzas,5,65.78
+2025-03-19,Ana,Cuaderno profesional,4,39.82
+2025-03-20,Luis,Folder carta,5,6.07
+2025-03-20,Luis,Mochila escolar,4,255.98
+2025-03-20,Ana,Folder carta,5,6.24
+2025-03-20,Marcela,Pluma azul (caja),6,54.07
+2025-03-20,Marcela,Pluma azul (caja),1,57.52
+2025-03-20,Marcela,Lápiz HB (caja),2,42.87
+2025-03-21,Luis,Cuaderno profesional,2,38.81
+2025-03-21,Marcela,Colores 24 pzas,5,66.8
+2025-03-21,Ana,Cuaderno profesional,1,39.49
+2025-03-21,Marcela,Hojas blancas (500),6,98.01
+2025-03-22,Ana,Pluma azul (caja),4,55.87
+2025-03-22,Marcela,Hojas blancas (500),4,96.3
+2025-03-22,Jorge,Lápiz HB (caja),3,43.45
+2025-03-22,Luis,Folder carta,4,6.15
+2025-03-24,Marcela,Marcatextos,6,17.67
+2025-03-24,Jorge,Engrapadora,2,84.8
+2025-03-24,Ana,Tijeras,3,28.31
+2025-03-24,Jorge,Lápiz HB (caja),2,41.15
+2025-03-25,Jorge,Pluma azul (caja),5,53.57
+2025-03-25,Luis,Folder carta,3,6.28
+2025-03-25,Luis,Hojas blancas (500),2,97.63
+2025-03-25,Jorge,Folder carta,3,6.07
+2025-03-25,Jorge,Folder carta,5,5.86
+2025-03-25,Marcela,Folder carta,1,5.94
+2025-03-26,Jorge,Hojas blancas (500),3,97.12
+2025-03-26,Jorge,Folder carta,2,6.23
+2025-03-26,Jorge,Hojas blancas (500),3,97.68
+2025-03-26,Luis,Cuaderno profesional,3,37.02
+2025-03-26,Jorge,Folder carta,5,5.86
+2025-03-26,Ana,Lápiz HB (caja),2,44.06
+2025-03-27,Marcela,Engrapadora,5,85.13
+2025-03-27,Luis,Hojas blancas (500),5,97.89
+2025-03-27,Ana,Folder carta,1,6.06
+2025-03-27,Jorge,Pluma azul (caja),5,54.82
+2025-03-27,Luis,Folder carta,3,6.11
+2025-03-28,Marcela,Marcatextos,5,18.35
+2025-03-28,Jorge,Marcatextos,6,18.65
+2025-03-28,Ana,Calculadora básica,3,120.96
+2025-03-28,Jorge,Marcatextos,5,17.62
+2025-03-28,Ana,Lápiz HB (caja),5,43.76
+2025-03-28,Luis,Folder carta,6,6.28
+2025-03-29,Jorge,Cuaderno profesional,2,38.32
+2025-03-29,Ana,Pegamento en barra,2,14.84
+2025-03-29,Luis,Cuaderno profesional,4,37.81
+2025-03-29,Jorge,Colores 24 pzas,6,65.18
+2025-03-29,Luis,Tijeras,5,28.74
+2025-03-31,Luis,Folder carta,4,5.97
+2025-03-31,Marcela,Hojas blancas (500),6,94.75
+2025-03-31,Marcela,Tijeras,5,28.77
+2025-03-31,Marcela,Folder carta,5,6.28
+2025-04-01,Marcela,Lápiz HB (caja),3,43.9
+2025-04-01,Jorge,Colores 24 pzas,3,66.64
+2025-04-01,Marcela,Folder carta,3,6.09
+2025-04-01,Jorge,Pluma azul (caja),4,56.33
+2025-04-01,Luis,Pegamento en barra,3,15.7
+2025-04-01,Ana,Cuaderno profesional,3,39.76
+2025-04-02,Marcela,Tijeras,5,27.64
+2025-04-02,Luis,Colores 24 pzas,2,63.76
+2025-04-02,Luis,Cuaderno profesional,6,39.61
+2025-04-02,Marcela,Pluma azul (caja),6,53.79
+2025-04-02,Luis,Folder carta,1,6.15
+2025-04-02,Luis,Engrapadora,4,89.1
+2025-04-03,Jorge,Colores 24 pzas,4,67.63
+2025-04-03,Marcela,Colores 24 pzas,3,66.98
+2025-04-03,Ana,Lápiz HB (caja),6,40.94
+2025-04-03,Ana,Calculadora básica,2,121.54
+2025-04-04,Jorge,Hojas blancas (500),4,92.43
+2025-04-04,Marcela,Pluma azul (caja),1,56.65
+2025-04-04,Ana,Cuaderno profesional,3,38.59
+2025-04-05,Jorge,Lápiz HB (caja),2,44.06
+2025-04-05,Luis,Pegamento en barra,1,15.11
+2025-04-05,Marcela,Marcatextos,6,18.51
+2025-04-05,Marcela,Pluma azul (caja),5,56.59
+2025-04-05,Jorge,Colores 24 pzas,4,64.05
+2025-04-05,Ana,Folder carta,2,5.86
+2025-04-07,Jorge,Hojas blancas (500),2,92.2
+2025-04-07,Marcela,Folder carta,3,5.95
+2025-04-07,Marcela,Calculadora básica,6,121.9
+2025-04-07,Ana,Marcatextos,4,17.8
+2025-04-07,Marcela,Lápiz HB (caja),6,42.1
+2025-04-07,Marcela,Cuaderno profesional,3,39.65
+2025-04-08,Luis,Mochila escolar,4,256.76
+2025-04-08,Marcela,Pluma azul (caja),4,56.64
+2025-04-08,Luis,Colores 24 pzas,2,67.8
+2025-04-08,Ana,Colores 24 pzas,5,66.15
+2025-04-09,Ana,Cuaderno profesional,5,38.58
+2025-04-09,Luis,Hojas blancas (500),2,93.69
+2025-04-09,Ana,Marcatextos,6,18.21
+2025-04-10,Ana,Pluma azul (caja),5,55.92
+2025-04-10,Luis,Folder carta,5,5.85
+2025-04-10,Jorge,Folder carta,6,6.09
+2025-04-10,Jorge,Pegamento en barra,3,15.42
+2025-04-10,Ana,Pegamento en barra,1,15.44
+2025-04-11,Ana,Folder carta,4,5.85
+2025-04-11,Luis,Cuaderno profesional,6,38.1
+2025-04-11,Jorge,Engrapadora,3,86.84
+2025-04-12,Jorge,Engrapadora,4,85.05
+2025-04-12,Luis,Cuaderno profesional,6,39.79
+2025-04-12,Jorge,Pegamento en barra,5,14.69
+2025-04-12,Ana,Pluma azul (caja),1,57.66
+2025-04-12,Jorge,Engrapadora,5,85.6
+2025-04-14,Luis,Folder carta,6,5.89
+2025-04-14,Jorge,Tijeras,5,27.23
+2025-04-14,Ana,Tijeras,2,29.14
+2025-04-14,Ana,Pluma azul (caja),4,53.79
+2025-04-15,Ana,Calculadora básica,2,123.15
+2025-04-15,Luis,Tijeras,5,28.06
+2025-04-15,Ana,Pluma azul (caja),2,57.15
+2025-04-15,Marcela,Folder carta,5,5.96
+2025-04-15,Marcela,Calculadora básica,2,122.86
+2025-04-16,Marcela,Colores 24 pzas,3,64.2
+2025-04-16,Luis,Cuaderno profesional,6,39.74
+2025-04-16,Ana,Colores 24 pzas,3,65.94
+2025-04-16,Marcela,Hojas blancas (500),6,97.25
+2025-04-17,Jorge,Folder carta,2,5.89
+2025-04-17,Luis,Tijeras,3,28.22
+2025-04-17,Jorge,Pegamento en barra,1,14.72
+2025-04-17,Luis,Calculadora básica,4,125.69
+2025-04-17,Ana,Lápiz HB (caja),4,41.42
+2025-04-18,Marcela,Tijeras,4,27.59
+2025-04-18,Ana,Colores 24 pzas,2,66.19
+2025-04-18,Luis,Pegamento en barra,4,15.26
+2025-04-18,Marcela,Pluma azul (caja),1,57.34
+2025-04-18,Ana,Pluma azul (caja),6,54.19
+2025-04-19,Luis,Engrapadora,6,85.71
+2025-04-19,Luis,Mochila escolar,5,256.45
+2025-04-19,Jorge,Marcatextos,5,17.87
+2025-04-19,Marcela,Colores 24 pzas,5,64.65
+2025-04-21,Marcela,Pegamento en barra,2,15.42
+2025-04-21,Luis,Marcatextos,6,18.06
+2025-04-21,Jorge,Pluma azul (caja),3,54.5
+2025-04-21,Jorge,Pluma azul (caja),5,54.8
+2025-04-21,Marcela,Pegamento en barra,3,15.15
+2025-04-22,Jorge,Tijeras,4,28.25
+2025-04-22,Luis,Pluma azul (caja),2,56.85
+2025-04-22,Ana,Tijeras,5,28.25
+2025-04-22,Ana,Cuaderno profesional,1,39.43
+2025-04-23,Ana,Pluma azul (caja),2,56.46
+2025-04-23,Jorge,Folder carta,6,6.0
+2025-04-23,Jorge,Folder carta,1,5.82
+2025-04-24,Marcela,Cuaderno profesional,1,39.06
+2025-04-24,Jorge,Folder carta,2,6.15
+2025-04-24,Luis,Cuaderno profesional,2,37.15
+2025-04-24,Marcela,Pluma azul (caja),3,55.67
+2025-04-24,Jorge,Tijeras,4,27.34
+2025-04-24,Luis,Calculadora básica,3,125.91
+2025-04-25,Ana,Colores 24 pzas,1,67.51
+2025-04-25,Jorge,Folder carta,1,6.0
+2025-04-25,Ana,Mochila escolar,4,266.82
+2025-04-25,Marcela,Pegamento en barra,5,15.32
+2025-04-26,Ana,Engrapadora,2,89.07
+2025-04-26,Jorge,Pluma azul (caja),3,57.17
+2025-04-28,Ana,Hojas blancas (500),2,98.98
+2025-04-28,Luis,Hojas blancas (500),5,94.54
+2025-04-28,Jorge,Pluma azul (caja),1,56.96
+2025-04-28,Jorge,Lápiz HB (caja),6,42.63
+2025-04-28,Luis,Hojas blancas (500),6,94.67
+2025-04-29,Marcela,Tijeras,1,28.28
+2025-04-29,Ana,Cuaderno profesional,3,37.57
+2025-04-29,Jorge,Mochila escolar,3,264.97
+2025-04-29,Jorge,Cuaderno profesional,4,37.69
+2025-04-29,Jorge,Pluma azul (caja),4,55.78
+2025-04-30,Marcela,Marcatextos,2,18.57
+2025-04-30,Luis,Colores 24 pzas,4,63.48
+2025-04-30,Jorge,Colores 24 pzas,3,66.35
+2025-04-30,Marcela,Marcatextos,4,17.59
+2025-04-30,Luis,Marcatextos,1,17.85
+2025-05-01,Jorge,Pluma azul (caja),1,55.32
+2025-05-01,Ana,Cuaderno profesional,5,37.94
+2025-05-01,Jorge,Calculadora básica,1,119.51
+2025-05-01,Ana,Lápiz HB (caja),6,42.04
+2025-05-01,Luis,Hojas blancas (500),5,99.03
+2025-05-01,Luis,Folder carta,2,6.15
+2025-05-02,Marcela,Pluma azul (caja),4,54.09
+2025-05-02,Marcela,Lápiz HB (caja),3,43.37
+2025-05-02,Jorge,Hojas blancas (500),5,97.63
+2025-05-02,Luis,Mochila escolar,3,261.72
+2025-05-03,Jorge,Cuaderno profesional,3,38.06
+2025-05-03,Luis,Folder carta,3,6.03
+2025-05-03,Luis,Marcatextos,4,18.82
+2025-05-03,Marcela,Lápiz HB (caja),3,43.98
+2025-05-03,Luis,Tijeras,3,28.58
+2025-05-05,Luis,Marcatextos,5,17.62
+2025-05-05,Ana,Engrapadora,6,83.67
+2025-05-05,Jorge,Folder carta,3,6.16
+2025-05-06,Jorge,Pegamento en barra,6,14.63
+2025-05-06,Luis,Folder carta,3,6.12
+2025-05-06,Jorge,Colores 24 pzas,1,66.77
+2025-05-06,Jorge,Folder carta,5,6.11
+2025-05-06,Jorge,Folder carta,5,6.26
+2025-05-06,Ana,Cuaderno profesional,1,39.8
+2025-05-07,Ana,Marcatextos,5,18.39
+2025-05-07,Jorge,Engrapadora,3,87.06
+2025-05-07,Ana,Engrapadora,1,85.38
+2025-05-07,Luis,Lápiz HB (caja),4,42.46
+2025-05-07,Luis,Marcatextos,3,18.13
+2025-05-08,Marcela,Engrapadora,4,85.73
+2025-05-08,Luis,Hojas blancas (500),3,92.8
+2025-05-08,Luis,Lápiz HB (caja),5,42.27
+2025-05-09,Marcela,Folder carta,1,6.15
+2025-05-09,Ana,Lápiz HB (caja),1,43.46
+2025-05-09,Luis,Pegamento en barra,6,15.33
+2025-05-10,Luis,Lápiz HB (caja),3,41.33
+2025-05-10,Luis,Folder carta,4,6.28
+2025-05-10,Jorge,Mochila escolar,4,256.08
+2025-05-10,Luis,Cuaderno profesional,4,38.73
+2025-05-10,Luis,Calculadora básica,2,120.13
+2025-05-12,Luis,Tijeras,3,28.45
+2025-05-12,Marcela,Marcatextos,6,18.12
+2025-05-12,Marcela,Pegamento en barra,5,15.18
+2025-05-12,Ana,Marcatextos,3,18.03
+2025-05-13,Luis,Marcatextos,6,18.12
+2025-05-13,Ana,Colores 24 pzas,6,64.6
+2025-05-13,Marcela,Pluma azul (caja),1,53.87
+2025-05-13,Jorge,Pluma azul (caja),4,56.4
+2025-05-13,Jorge,Calculadora básica,2,121.92
+2025-05-13,Luis,Folder carta,5,6.08
+2025-05-14,Ana,Pluma azul (caja),3,57.05
+2025-05-14,Luis,Hojas blancas (500),4,95.83
+2025-05-14,Jorge,Engrapadora,4,85.89
+2025-05-14,Jorge,Colores 24 pzas,4,65.21
+2025-05-14,Luis,Pluma azul (caja),3,55.84
+2025-05-15,Marcela,Cuaderno profesional,2,37.54
+2025-05-15,Jorge,Tijeras,5,28.43
+2025-05-15,Marcela,Folder carta,5,6.09
+2025-05-15,Ana,Pegamento en barra,6,14.99
+2025-05-15,Jorge,Folder carta,1,5.92
+2025-05-16,Ana,Lápiz HB (caja),4,43.68
+2025-05-16,Ana,Lápiz HB (caja),4,43.64
+2025-05-16,Luis,Pegamento en barra,2,14.69
+2025-05-16,Marcela,Pegamento en barra,6,15.26
+2025-05-17,Luis,Mochila escolar,2,261.11
+2025-05-17,Marcela,Pegamento en barra,5,15.52
+2025-05-17,Marcela,Lápiz HB (caja),6,42.55
+2025-05-19,Ana,Hojas blancas (500),2,96.06
+2025-05-19,Ana,Engrapadora,3,87.79
+2025-05-19,Luis,Pegamento en barra,2,14.7
+2025-05-19,Luis,Pluma azul (caja),6,54.77
+2025-05-20,Marcela,Marcatextos,6,17.66
+2025-05-20,Ana,Folder carta,4,6.04
+2025-05-20,Marcela,Folder carta,4,5.95
+2025-05-20,Ana,Hojas blancas (500),6,94.64
+2025-05-20,Marcela,Cuaderno profesional,1,39.82
+2025-05-20,Jorge,Tijeras,2,28.05
+2025-05-21,Luis,Lápiz HB (caja),5,42.58
+2025-05-21,Ana,Pegamento en barra,1,15.5
+2025-05-21,Jorge,Cuaderno profesional,1,39.24
+2025-05-22,Jorge,Pluma azul (caja),4,57.12
+2025-05-22,Luis,Cuaderno profesional,6,39.77
+2025-05-22,Marcela,Hojas blancas (500),2,98.85
+2025-05-22,Ana,Pegamento en barra,6,15.6
+2025-05-22,Luis,Marcatextos,1,17.58
+2025-05-23,Ana,Colores 24 pzas,6,64.27
+2025-05-23,Ana,Cuaderno profesional,2,37.51
+2025-05-23,Jorge,Calculadora básica,1,121.39
+2025-05-23,Ana,Cuaderno profesional,4,37.9
+2025-05-24,Luis,Colores 24 pzas,4,65.53
+2025-05-24,Ana,Cuaderno profesional,3,39.31
+2025-05-24,Jorge,Marcatextos,2,17.89
+2025-05-24,Ana,Colores 24 pzas,5,66.57
+2025-05-24,Luis,Calculadora básica,4,122.26
+2025-05-26,Jorge,Tijeras,2,29.22
+2025-05-26,Ana,Cuaderno profesional,5,37.17
+2025-05-26,Jorge,Tijeras,3,27.95
+2025-05-26,Ana,Tijeras,2,27.72
+2025-05-27,Marcela,Folder carta,6,6.11
+2025-05-27,Marcela,Cuaderno profesional,2,39.44
+2025-05-27,Jorge,Folder carta,3,6.06
+2025-05-27,Luis,Colores 24 pzas,4,67.13
+2025-05-27,Ana,Marcatextos,5,17.81
+2025-05-28,Jorge,Marcatextos,5,17.92
+2025-05-28,Luis,Folder carta,4,6.08
+2025-05-28,Ana,Hojas blancas (500),5,98.0
+2025-05-28,Ana,Cuaderno profesional,1,37.66
+2025-05-28,Marcela,Hojas blancas (500),6,95.17
+2025-05-29,Jorge,Colores 24 pzas,6,67.04
+2025-05-29,Luis,Folder carta,3,6.13
+2025-05-29,Luis,Cuaderno profesional,2,37.1
+2025-05-29,Ana,Folder carta,3,6.01
+2025-05-30,Ana,Pegamento en barra,4,14.62
+2025-05-30,Ana,Cuaderno profesional,3,38.72
+2025-05-30,Luis,Colores 24 pzas,1,66.47
+2025-05-30,Ana,Cuaderno profesional,2,37.28
+2025-05-31,Marcela,Folder carta,2,5.99
+2025-05-31,Marcela,Marcatextos,6,18.54
+2025-05-31,Ana,Hojas blancas (500),3,98.01
+2025-06-02,Ana,Cuaderno profesional,4,39.03
+2025-06-02,Jorge,Folder carta,5,5.99
+2025-06-02,Ana,Pluma azul (caja),5,54.04
+2025-06-02,Ana,Colores 24 pzas,1,63.65
+2025-06-02,Ana,Pegamento en barra,4,14.56
+2025-06-03,Luis,Marcatextos,1,18.79
+2025-06-03,Jorge,Folder carta,2,6.26
+2025-06-03,Marcela,Marcatextos,3,18.06
+2025-06-03,Ana,Pegamento en barra,5,15.24
+2025-06-04,Ana,Pluma azul (caja),4,55.62
+2025-06-04,Marcela,Cuaderno profesional,3,38.27
+2025-06-04,Ana,Marcatextos,3,18.26
+2025-06-04,Marcela,Pluma azul (caja),6,55.83
+2025-06-05,Jorge,Mochila escolar,2,261.85
+2025-06-05,Luis,Tijeras,2,28.38
+2025-06-05,Luis,Cuaderno profesional,5,38.11
+2025-06-05,Ana,Marcatextos,3,18.67
+2025-06-06,Ana,Pegamento en barra,2,15.42
+2025-06-06,Jorge,Folder carta,1,5.93
+2025-06-06,Marcela,Engrapadora,1,83.42
+2025-06-06,Jorge,Cuaderno profesional,6,37.56
+2025-06-06,Ana,Hojas blancas (500),5,95.63
+2025-06-06,Jorge,Cuaderno profesional,1,37.27
+2025-06-07,Luis,Calculadora básica,2,117.0
+2025-06-07,Jorge,Lápiz HB (caja),6,43.6
+2025-06-07,Jorge,Pegamento en barra,3,14.94
+2025-06-07,Luis,Pluma azul (caja),5,57.5
+2025-06-07,Jorge,Cuaderno profesional,4,37.18
+2025-06-09,Jorge,Marcatextos,3,18.57
+2025-06-09,Ana,Folder carta,2,6.23
+2025-06-09,Ana,Pegamento en barra,2,14.92
+2025-06-09,Ana,Pegamento en barra,6,14.94
+2025-06-10,Ana,Lápiz HB (caja),6,41.94
+2025-06-10,Luis,Lápiz HB (caja),1,43.5
+2025-06-10,Luis,Hojas blancas (500),1,98.64
+2025-06-10,Luis,Folder carta,1,6.21
+2025-06-10,Luis,Cuaderno profesional,2,39.38
+2025-06-11,Ana,Colores 24 pzas,5,67.93
+2025-06-11,Ana,Calculadora básica,1,125.21
+2025-06-11,Jorge,Engrapadora,2,83.79
+2025-06-11,Marcela,Cuaderno profesional,1,39.44
+2025-06-11,Luis,Cuaderno profesional,5,38.26
+2025-06-12,Jorge,Folder carta,1,6.17
+2025-06-12,Marcela,Marcatextos,2,18.07
+2025-06-12,Jorge,Hojas blancas (500),2,94.24
+2025-06-12,Luis,Cuaderno profesional,6,38.74
+2025-06-12,Jorge,Lápiz HB (caja),1,42.12
+2025-06-12,Jorge,Cuaderno profesional,2,38.02
+2025-06-13,Ana,Lápiz HB (caja),4,44.08
+2025-06-13,Jorge,Tijeras,3,27.96
+2025-06-13,Jorge,Hojas blancas (500),3,95.97
+2025-06-14,Luis,Pluma azul (caja),1,54.75
+2025-06-14,Ana,Hojas blancas (500),4,98.07
+2025-06-14,Luis,Folder carta,2,6.19
+2025-06-16,Ana,Lápiz HB (caja),2,43.48
+2025-06-16,Jorge,Calculadora básica,3,125.83
+2025-06-16,Luis,Hojas blancas (500),2,99.69
+2025-06-16,Marcela,Pluma azul (caja),5,54.75
+2025-06-16,Luis,Cuaderno profesional,5,38.99
+2025-06-16,Jorge,Hojas blancas (500),5,98.51
+2025-06-17,Ana,Lápiz HB (caja),1,42.39
+2025-06-17,Jorge,Pluma azul (caja),1,54.31
+2025-06-17,Luis,Marcatextos,3,18.34
+2025-06-17,Marcela,Colores 24 pzas,1,67.83
+2025-06-17,Luis,Cuaderno profesional,1,38.64
+2025-06-17,Ana,Pegamento en barra,3,15.58
+2025-06-18,Marcela,Calculadora básica,2,119.63
+2025-06-18,Jorge,Engrapadora,6,87.43
+2025-06-18,Luis,Engrapadora,6,86.86
+2025-06-18,Marcela,Engrapadora,2,87.17
+2025-06-19,Jorge,Colores 24 pzas,3,67.29
+2025-06-19,Luis,Tijeras,6,27.82
+2025-06-19,Jorge,Cuaderno profesional,5,38.99
+2025-06-20,Luis,Hojas blancas (500),6,99.5
+2025-06-20,Luis,Calculadora básica,3,125.39
+2025-06-20,Marcela,Tijeras,2,27.69
+2025-06-20,Marcela,Mochila escolar,4,272.23
+2025-06-20,Ana,Cuaderno profesional,3,37.5
+2025-06-20,Ana,Lápiz HB (caja),1,41.1
+2025-06-21,Luis,Marcatextos,4,18.51
+2025-06-21,Jorge,Folder carta,1,6.0
+2025-06-21,Luis,Pegamento en barra,2,15.5
+2025-06-21,Ana,Folder carta,3,6.2
+2025-06-21,Ana,Cuaderno profesional,1,37.65
+2025-06-23,Ana,Pluma azul (caja),3,53.68
+2025-06-23,Jorge,Calculadora básica,6,122.29
+2025-06-23,Luis,Cuaderno profesional,5,39.73
+2025-06-24,Ana,Hojas blancas (500),3,93.34
+2025-06-24,Marcela,Pluma azul (caja),6,54.19
+2025-06-24,Ana,Lápiz HB (caja),4,41.54
+2025-06-24,Luis,Calculadora básica,1,124.46
+2025-06-24,Marcela,Marcatextos,6,18.08
+2025-06-24,Ana,Mochila escolar,1,262.19
+2025-06-24,Ana,Pluma azul (caja),4,56.16
+2025-06-25,Marcela,Marcatextos,1,18.16
+2025-06-25,Marcela,Colores 24 pzas,4,65.07
+2025-06-25,Marcela,Marcatextos,4,18.1
+2025-06-25,Marcela,Folder carta,5,5.93
+2025-06-25,Ana,Cuaderno profesional,1,39.15
+2025-06-26,Jorge,Colores 24 pzas,5,67.25
+2025-06-26,Jorge,Pluma azul (caja),5,53.62
+2025-06-26,Jorge,Folder carta,5,6.08
+2025-06-26,Ana,Hojas blancas (500),4,95.77
+2025-06-27,Luis,Folder carta,1,6.25
+2025-06-27,Luis,Hojas blancas (500),2,95.56
+2025-06-27,Jorge,Pegamento en barra,1,14.7
+2025-06-27,Luis,Engrapadora,5,85.41
+2025-06-27,Ana,Lápiz HB (caja),1,43.8
+2025-06-27,Marcela,Marcatextos,3,18.03
+2025-06-28,Ana,Folder carta,6,6.26
+2025-06-28,Jorge,Mochila escolar,1,263.07
+2025-06-28,Ana,Folder carta,1,5.89
+2025-06-30,Marcela,Lápiz HB (caja),4,42.54
+2025-06-30,Jorge,Lápiz HB (caja),1,42.94
+2025-06-30,Jorge,Pluma azul (caja),1,55.12
+2025-06-30,Luis,Marcatextos,1,18.73
+2025-07-01,Marcela,Tijeras,1,29.22
+2025-07-01,Marcela,Marcatextos,3,18.6
+2025-07-01,Ana,Pegamento en barra,2,15.58
+2025-07-01,Jorge,Pluma azul (caja),3,57.64
+2025-07-01,Ana,Lápiz HB (caja),2,42.14
+2025-07-02,Marcela,Folder carta,1,6.05
+2025-07-02,Marcela,Folder carta,6,5.9
+2025-07-03,Ana,Folder carta,2,5.89
+2025-07-03,Ana,Pluma azul (caja),2,57.01
+2025-07-03,Marcela,Cuaderno profesional,6,37.01
+2025-07-03,Jorge,Pluma azul (caja),5,54.97
+2025-07-03,Ana,Marcatextos,2,18.79
+2025-07-03,Luis,Marcatextos,4,18.32
+2025-07-03,Luis,Calculadora básica,3,119.76
+2025-07-04,Luis,Lápiz HB (caja),5,42.04
+2025-07-04,Luis,Tijeras,6,27.64
+2025-07-04,Jorge,Pluma azul (caja),5,54.26
+2025-07-04,Ana,Cuaderno profesional,4,39.23
+2025-07-04,Ana,Hojas blancas (500),2,97.07
+2025-07-05,Marcela,Lápiz HB (caja),6,43.45
+2025-07-05,Jorge,Engrapadora,4,86.82
+2025-07-05,Luis,Pegamento en barra,4,15.1
+2025-07-07,Ana,Mochila escolar,5,264.36
+2025-07-07,Marcela,Engrapadora,5,89.02
+2025-07-07,Marcela,Colores 24 pzas,6,66.22
+2025-07-07,Marcela,Cuaderno profesional,6,37.05
+2025-07-07,Marcela,Marcatextos,2,17.86
+2025-07-08,Ana,Pluma azul (caja),5,56.72
+2025-07-08,Luis,Folder carta,6,5.97
+2025-07-08,Marcela,Cuaderno profesional,3,38.37
+2025-07-08,Ana,Hojas blancas (500),5,95.22
+2025-07-08,Luis,Colores 24 pzas,3,66.02
+2025-07-08,Jorge,Tijeras,6,27.66
+2025-07-08,Luis,Marcatextos,6,17.89
+2025-07-09,Marcela,Cuaderno profesional,6,37.25
+2025-07-09,Luis,Pegamento en barra,6,15.47
+2025-07-09,Luis,Hojas blancas (500),3,97.12
+2025-07-09,Jorge,Pluma azul (caja),3,57.18
+2025-07-09,Jorge,Marcatextos,1,18.3
+2025-07-09,Ana,Folder carta,4,6.24
+2025-07-10,Jorge,Hojas blancas (500),5,95.95
+2025-07-10,Luis,Lápiz HB (caja),2,40.92
+2025-07-10,Jorge,Engrapadora,2,84.78
+2025-07-10,Ana,Lápiz HB (caja),4,43.14
+2025-07-10,Marcela,Marcatextos,6,18.88
+2025-07-11,Luis,Pluma azul (caja),4,56.75
+2025-07-11,Luis,Tijeras,5,28.91
+2025-07-11,Jorge,Folder carta,4,6.03
+2025-07-11,Luis,Marcatextos,6,17.51
+2025-07-11,Marcela,Marcatextos,5,17.48
+2025-07-11,Luis,Pluma azul (caja),2,56.33
+2025-07-11,Luis,Colores 24 pzas,1,64.84
+2025-07-12,Luis,Marcatextos,1,18.31
+2025-07-12,Marcela,Pegamento en barra,4,14.91
+2025-07-12,Marcela,Tijeras,4,28.5
+2025-07-12,Marcela,Hojas blancas (500),4,99.72
+2025-07-12,Jorge,Marcatextos,1,17.73
+2025-07-12,Luis,Pluma azul (caja),2,56.55
+2025-07-14,Ana,Pluma azul (caja),4,54.96
+2025-07-14,Ana,Pegamento en barra,5,14.86
+2025-07-14,Ana,Engrapadora,1,86.95
+2025-07-14,Jorge,Colores 24 pzas,1,65.22
+2025-07-14,Luis,Folder carta,2,6.05
+2025-07-15,Marcela,Colores 24 pzas,4,66.33
+2025-07-15,Marcela,Colores 24 pzas,5,66.49
+2025-07-15,Ana,Mochila escolar,5,255.05
+2025-07-15,Ana,Colores 24 pzas,1,63.66
+2025-07-16,Luis,Tijeras,3,29.02
+2025-07-16,Ana,Colores 24 pzas,5,64.59
+2025-07-16,Jorge,Folder carta,3,5.92
+2025-07-17,Ana,Pluma azul (caja),1,53.41
+2025-07-17,Luis,Pegamento en barra,1,15.35
+2025-07-17,Ana,Tijeras,3,27.33
+2025-07-17,Marcela,Colores 24 pzas,3,65.43
+2025-07-17,Luis,Folder carta,1,5.87
+2025-07-17,Marcela,Pegamento en barra,4,14.98
+2025-07-18,Luis,Tijeras,6,27.26
+2025-07-18,Jorge,Colores 24 pzas,5,64.76
+2025-07-18,Marcela,Lápiz HB (caja),3,43.2
+2025-07-18,Jorge,Pluma azul (caja),3,55.11
+2025-07-18,Jorge,Pegamento en barra,4,15.38
+2025-07-19,Ana,Colores 24 pzas,2,67.19
+2025-07-19,Luis,Colores 24 pzas,1,63.35
+2025-07-19,Jorge,Folder carta,2,6.1
+2025-07-19,Ana,Mochila escolar,6,268.41
+2025-07-19,Luis,Pegamento en barra,4,15.42
+2025-07-21,Marcela,Folder carta,6,5.84
+2025-07-21,Luis,Lápiz HB (caja),6,43.11
+2025-07-21,Ana,Pegamento en barra,4,15.17
+2025-07-21,Marcela,Colores 24 pzas,6,64.34
+2025-07-21,Ana,Colores 24 pzas,1,65.05
+2025-07-21,Jorge,Colores 24 pzas,4,63.87
+2025-07-22,Jorge,Pegamento en barra,3,14.64
+2025-07-22,Ana,Lápiz HB (caja),5,44.0
+2025-07-22,Jorge,Pluma azul (caja),2,56.18
+2025-07-22,Jorge,Cuaderno profesional,1,38.21
+2025-07-22,Ana,Pegamento en barra,4,15.09
+2025-07-23,Ana,Folder carta,1,5.84
+2025-07-23,Marcela,Tijeras,5,29.32
+2025-07-23,Jorge,Calculadora básica,3,122.68
+2025-07-23,Luis,Marcatextos,4,17.54
+2025-07-23,Jorge,Marcatextos,6,18.57
+2025-07-24,Ana,Colores 24 pzas,1,66.77
+2025-07-24,Marcela,Tijeras,3,27.66
+2025-07-24,Marcela,Pegamento en barra,5,15.71
+2025-07-24,Ana,Folder carta,2,6.16
+2025-07-24,Jorge,Folder carta,1,6.21
+2025-07-25,Luis,Pluma azul (caja),4,57.1
+2025-07-25,Marcela,Pegamento en barra,1,14.78
+2025-07-25,Ana,Tijeras,4,27.26
+2025-07-25,Luis,Folder carta,4,6.1
+2025-07-25,Jorge,Cuaderno profesional,5,39.1
+2025-07-26,Luis,Folder carta,6,6.06
+2025-07-26,Luis,Calculadora básica,1,123.41
+2025-07-26,Marcela,Marcatextos,5,18.32
+2025-07-26,Luis,Hojas blancas (500),3,95.33
+2025-07-26,Marcela,Marcatextos,4,17.95
+2025-07-26,Marcela,Pegamento en barra,6,14.72
+2025-07-28,Luis,Tijeras,2,28.4
+2025-07-28,Marcela,Pluma azul (caja),6,56.49
+2025-07-28,Luis,Pluma azul (caja),5,56.48
+2025-07-28,Ana,Folder carta,3,6.13
+2025-07-29,Jorge,Calculadora básica,6,121.99
+2025-07-29,Marcela,Tijeras,4,29.04
+2025-07-29,Ana,Pegamento en barra,4,15.18
+2025-07-29,Luis,Pluma azul (caja),3,56.3
+2025-07-29,Marcela,Tijeras,6,27.52
+2025-07-30,Ana,Colores 24 pzas,3,64.58
+2025-07-30,Luis,Pegamento en barra,6,14.67
+2025-07-30,Marcela,Colores 24 pzas,6,65.07
+2025-07-30,Jorge,Colores 24 pzas,4,67.87
+2025-07-30,Marcela,Hojas blancas (500),5,99.57
+2025-07-31,Luis,Cuaderno profesional,5,39.12
+2025-07-31,Jorge,Pegamento en barra,2,15.58
+2025-07-31,Marcela,Hojas blancas (500),5,97.51
+2025-07-31,Luis,Folder carta,3,6.11
+2025-07-31,Ana,Folder carta,2,6.29
+2025-07-31,Ana,Engrapadora,4,87.45
+2025-07-31,Marcela,Cuaderno profesional,2,37.71
+2025-07-31,Ana,Pluma azul (caja),3,57.07
+2025-08-01,Ana,Cuaderno profesional,6,39.68
+2025-08-01,Jorge,Mochila escolar,5,265.97
+2025-08-01,Marcela,Folder carta,5,5.85
+2025-08-01,Ana,Pluma azul (caja),5,54.16
+2025-08-02,Jorge,Pluma azul (caja),1,55.74
+2025-08-02,Marcela,Marcatextos,3,18.73
+2025-08-02,Jorge,Marcatextos,5,17.77
+2025-08-02,Ana,Pegamento en barra,1,15.73
+2025-08-02,Luis,Colores 24 pzas,1,65.37
+2025-08-02,Ana,Colores 24 pzas,4,64.72
+2025-08-02,Ana,Lápiz HB (caja),5,43.17
+2025-08-02,Jorge,Pegamento en barra,4,15.0
+2025-08-02,Luis,Cuaderno profesional,3,39.59
+2025-08-02,Luis,Folder carta,5,6.28
+2025-08-02,Luis,Folder carta,6,6.12
+2025-08-02,Jorge,Mochila escolar,1,256.63
+2025-08-04,Jorge,Pegamento en barra,6,15.44
+2025-08-04,Luis,Pegamento en barra,1,14.64
+2025-08-04,Ana,Folder carta,1,5.98
+2025-08-04,Ana,Cuaderno profesional,5,39.27
+2025-08-04,Jorge,Pegamento en barra,4,15.64
+2025-08-04,Marcela,Folder carta,1,6.01
+2025-08-04,Ana,Marcatextos,6,17.63
+2025-08-04,Ana,Tijeras,6,27.3
+2025-08-04,Ana,Pegamento en barra,3,14.98
+2025-08-04,Ana,Tijeras,3,27.84
+2025-08-04,Jorge,Tijeras,6,28.14
+2025-08-04,Luis,Cuaderno profesional,2,37.34
+2025-08-05,Marcela,Tijeras,6,28.94
+2025-08-05,Marcela,Pluma azul (caja),1,56.33
+2025-08-05,Ana,Folder carta,1,6.09
+2025-08-05,Ana,Cuaderno profesional,3,38.67
+2025-08-05,Marcela,Pluma azul (caja),2,56.61
+2025-08-05,Luis,Folder carta,2,6.13
+2025-08-05,Marcela,Pluma azul (caja),2,56.06
+2025-08-05,Ana,Cuaderno profesional,5,38.9
+2025-08-05,Marcela,Folder carta,6,6.08
+2025-08-05,Jorge,Cuaderno profesional,3,37.16
+2025-08-05,Luis,Marcatextos,1,18.43
+2025-08-05,Luis,Lápiz HB (caja),3,40.97
+2025-08-05,Marcela,Folder carta,6,5.98
+2025-08-05,Marcela,Calculadora básica,3,121.83
+2025-08-05,Marcela,Hojas blancas (500),2,93.43
+2025-08-05,Jorge,Tijeras,3,28.76
+2025-08-06,Jorge,Tijeras,4,29.13
+2025-08-06,Ana,Marcatextos,2,17.9
+2025-08-06,Marcela,Colores 24 pzas,2,63.48
+2025-08-06,Ana,Hojas blancas (500),6,93.64
+2025-08-06,Ana,Cuaderno profesional,5,36.92
+2025-08-06,Luis,Calculadora básica,1,123.78
+2025-08-06,Jorge,Folder carta,6,6.08
+2025-08-06,Luis,Tijeras,5,27.98
+2025-08-06,Jorge,Tijeras,5,27.81
+2025-08-06,Ana,Folder carta,6,6.01
+2025-08-06,Luis,Pluma azul (caja),5,57.59
+2025-08-07,Luis,Pluma azul (caja),6,54.05
+2025-08-07,Ana,Tijeras,2,29.26
+2025-08-07,Marcela,Tijeras,3,27.68
+2025-08-07,Marcela,Pluma azul (caja),4,56.29
+2025-08-07,Ana,Folder carta,1,6.04
+2025-08-07,Marcela,Engrapadora,6,84.65
+2025-08-07,Luis,Lápiz HB (caja),4,42.57
+2025-08-07,Ana,Colores 24 pzas,5,64.95
+2025-08-07,Luis,Lápiz HB (caja),5,44.01
+2025-08-08,Ana,Marcatextos,5,18.6
+2025-08-08,Luis,Hojas blancas (500),1,95.49
+2025-08-08,Luis,Folder carta,2,5.95
+2025-08-08,Ana,Pluma azul (caja),6,56.0
+2025-08-08,Ana,Pluma azul (caja),4,56.92
+2025-08-08,Luis,Colores 24 pzas,6,65.54
+2025-08-09,Ana,Pegamento en barra,2,14.58
+2025-08-09,Ana,Calculadora básica,5,117.95
+2025-08-09,Luis,Pluma azul (caja),5,54.08
+2025-08-09,Ana,Hojas blancas (500),6,96.71
+2025-08-09,Ana,Tijeras,2,29.0
+2025-08-09,Jorge,Folder carta,2,6.3
+2025-08-09,Luis,Pluma azul (caja),5,55.16
+2025-08-09,Marcela,Pegamento en barra,2,14.77
+2025-08-09,Jorge,Tijeras,5,27.93
+2025-08-09,Jorge,Calculadora básica,2,118.61
+2025-08-09,Jorge,Cuaderno profesional,2,37.48
+2025-08-09,Ana,Mochila escolar,5,255.89
+2025-08-09,Jorge,Folder carta,6,5.88
+2025-08-09,Ana,Pluma azul (caja),6,56.01
+2025-08-11,Jorge,Marcatextos,2,17.52
+2025-08-11,Jorge,Hojas blancas (500),3,95.81
+2025-08-11,Ana,Calculadora básica,4,123.52
+2025-08-11,Luis,Pluma azul (caja),1,55.45
+2025-08-11,Jorge,Lápiz HB (caja),3,43.69
+2025-08-11,Ana,Pluma azul (caja),5,56.47
+2025-08-11,Jorge,Folder carta,6,6.07
+2025-08-11,Jorge,Pluma azul (caja),3,56.89
+2025-08-12,Marcela,Cuaderno profesional,3,38.16
+2025-08-12,Marcela,Pegamento en barra,5,15.06
+2025-08-12,Luis,Lápiz HB (caja),4,43.03
+2025-08-12,Luis,Folder carta,3,6.09
+2025-08-12,Marcela,Folder carta,5,6.05
+2025-08-12,Luis,Marcatextos,6,18.48
+2025-08-12,Luis,Cuaderno profesional,1,37.56
+2025-08-12,Marcela,Pluma azul (caja),5,55.11
+2025-08-13,Ana,Cuaderno profesional,1,38.04
+2025-08-13,Jorge,Pegamento en barra,1,15.12
+2025-08-13,Ana,Cuaderno profesional,5,37.53
+2025-08-13,Jorge,Cuaderno profesional,5,38.03
+2025-08-13,Ana,Colores 24 pzas,2,64.54
+2025-08-13,Luis,Colores 24 pzas,6,65.33
+2025-08-13,Luis,Hojas blancas (500),1,96.09
+2025-08-14,Luis,Tijeras,5,28.3
+2025-08-14,Luis,Pluma azul (caja),6,53.51
+2025-08-14,Marcela,Cuaderno profesional,4,37.34
+2025-08-14,Luis,Marcatextos,5,18.03
+2025-08-14,Ana,Cuaderno profesional,5,39.0
+2025-08-14,Marcela,Lápiz HB (caja),3,43.53
+2025-08-14,Luis,Engrapadora,4,84.33
+2025-08-14,Marcela,Hojas blancas (500),2,96.52
+2025-08-15,Ana,Cuaderno profesional,5,37.75
+2025-08-15,Marcela,Hojas blancas (500),6,98.81
+2025-08-15,Jorge,Folder carta,2,6.0
+2025-08-15,Jorge,Tijeras,6,29.31
+2025-08-15,Ana,Folder carta,4,6.1
+2025-08-15,Luis,Cuaderno profesional,6,37.07
+2025-08-15,Jorge,Colores 24 pzas,3,67.21
+2025-08-15,Marcela,Folder carta,2,5.82
+2025-08-15,Marcela,Lápiz HB (caja),1,42.08
+2025-08-16,Marcela,Folder carta,3,5.91
+2025-08-16,Luis,Pluma azul (caja),6,55.87
+2025-08-16,Jorge,Colores 24 pzas,6,67.78
+2025-08-16,Marcela,Pluma azul (caja),2,56.59
+2025-08-16,Marcela,Pluma azul (caja),2,57.02
+2025-08-16,Ana,Tijeras,6,27.43
+2025-08-16,Ana,Hojas blancas (500),5,95.89
+2025-08-16,Marcela,Hojas blancas (500),5,98.59
+2025-08-16,Marcela,Lápiz HB (caja),4,43.76
+2025-08-16,Marcela,Pluma azul (caja),4,56.71
+2025-08-16,Ana,Pluma azul (caja),5,55.89
+2025-08-18,Jorge,Folder carta,6,6.06
+2025-08-18,Ana,Tijeras,6,28.18
+2025-08-18,Ana,Folder carta,1,5.97
+2025-08-18,Ana,Colores 24 pzas,3,65.02
+2025-08-18,Luis,Marcatextos,5,18.7
+2025-08-18,Marcela,Lápiz HB (caja),3,41.65
+2025-08-18,Jorge,Pluma azul (caja),6,55.22
+2025-08-18,Jorge,Tijeras,3,27.98
+2025-08-18,Luis,Folder carta,1,6.09
+2025-08-18,Jorge,Tijeras,4,28.96
+2025-08-18,Luis,Pluma azul (caja),4,56.87
+2025-08-18,Jorge,Pegamento en barra,2,14.76
+2025-08-19,Marcela,Engrapadora,4,88.23
+2025-08-19,Ana,Lápiz HB (caja),4,42.63
+2025-08-19,Luis,Cuaderno profesional,3,37.36
+2025-08-19,Jorge,Folder carta,6,6.12
+2025-08-19,Marcela,Marcatextos,3,17.98
+2025-08-19,Luis,Cuaderno profesional,5,37.23
+2025-08-19,Luis,Calculadora básica,3,122.63
+2025-08-20,Ana,Folder carta,4,6.17
+2025-08-20,Luis,Mochila escolar,2,261.85
+2025-08-20,Jorge,Colores 24 pzas,6,67.88
+2025-08-20,Ana,Mochila escolar,1,260.62
+2025-08-20,Marcela,Pluma azul (caja),6,54.35
+2025-08-20,Jorge,Lápiz HB (caja),3,41.64
+2025-08-20,Marcela,Hojas blancas (500),6,98.09
+2025-08-20,Jorge,Calculadora básica,2,125.67
+2025-08-21,Luis,Pluma azul (caja),6,53.45
+2025-08-21,Ana,Lápiz HB (caja),2,43.24
+2025-08-21,Ana,Pluma azul (caja),4,53.8
+2025-08-21,Jorge,Folder carta,5,5.83
+2025-08-21,Marcela,Tijeras,5,27.35
+2025-08-21,Jorge,Pluma azul (caja),3,56.23
+2025-08-21,Jorge,Pluma azul (caja),6,56.6
+2025-08-21,Luis,Pluma azul (caja),1,55.67
+2025-08-21,Marcela,Cuaderno profesional,4,37.94
+2025-08-21,Marcela,Folder carta,5,6.24
+2025-08-21,Luis,Folder carta,5,6.29
+2025-08-21,Jorge,Calculadora básica,5,122.46
+2025-08-21,Marcela,Mochila escolar,4,263.3
+2025-08-21,Jorge,Folder carta,3,6.21
+2025-08-22,Luis,Lápiz HB (caja),3,40.74
+2025-08-22,Jorge,Lápiz HB (caja),4,42.54
+2025-08-22,Marcela,Lápiz HB (caja),5,43.31
+2025-08-22,Marcela,Pluma azul (caja),2,53.38
+2025-08-22,Jorge,Folder carta,2,6.09
+2025-08-22,Jorge,Pluma azul (caja),4,56.59
+2025-08-22,Luis,Pluma azul (caja),5,53.7
+2025-08-22,Marcela,Tijeras,3,29.2
+2025-08-22,Marcela,Colores 24 pzas,4,65.82
+2025-08-23,Luis,Pluma azul (caja),3,53.65
+2025-08-23,Jorge,Cuaderno profesional,3,38.24
+2025-08-23,Marcela,Colores 24 pzas,1,65.61
+2025-08-23,Ana,Pluma azul (caja),2,57.62
+2025-08-23,Luis,Engrapadora,6,84.37
+2025-08-23,Ana,Folder carta,2,5.82
+2025-08-23,Jorge,Cuaderno profesional,3,37.52
+2025-08-23,Marcela,Tijeras,4,28.28
+2025-08-23,Ana,Colores 24 pzas,2,63.22
+2025-08-23,Ana,Cuaderno profesional,5,39.22
+2025-08-23,Marcela,Folder carta,4,5.91
+2025-08-23,Luis,Pegamento en barra,4,14.7
+2025-08-25,Jorge,Tijeras,6,27.24
+2025-08-25,Luis,Tijeras,4,28.33
+2025-08-25,Marcela,Marcatextos,2,18.84
+2025-08-25,Ana,Mochila escolar,3,253.08
+2025-08-25,Marcela,Folder carta,1,5.96
+2025-08-25,Ana,Pegamento en barra,2,14.81
+2025-08-25,Luis,Mochila escolar,3,258.95
+2025-08-25,Luis,Calculadora básica,1,120.2
+2025-08-25,Jorge,Engrapadora,6,86.4
+2025-08-25,Ana,Calculadora básica,2,119.97
+2025-08-25,Marcela,Pluma azul (caja),6,53.75
+2025-08-26,Luis,Cuaderno profesional,6,37.94
+2025-08-26,Jorge,Folder carta,2,5.87
+2025-08-26,Marcela,Lápiz HB (caja),4,42.62
+2025-08-26,Jorge,Tijeras,3,27.21
+2025-08-26,Ana,Tijeras,4,27.72
+2025-08-26,Jorge,Colores 24 pzas,2,65.96
+2025-08-26,Marcela,Calculadora básica,6,121.62
+2025-08-27,Luis,Calculadora básica,1,124.66
+2025-08-27,Marcela,Folder carta,5,6.04
+2025-08-27,Jorge,Marcatextos,6,17.46
+2025-08-27,Marcela,Pluma azul (caja),5,53.43
+2025-08-27,Jorge,Pluma azul (caja),2,56.52
+2025-08-28,Luis,Folder carta,5,6.06
+2025-08-28,Marcela,Lápiz HB (caja),1,42.12
+2025-08-28,Ana,Cuaderno profesional,2,38.86
+2025-08-28,Ana,Pluma azul (caja),4,53.49
+2025-08-28,Jorge,Pluma azul (caja),6,53.49
+2025-08-28,Marcela,Folder carta,1,6.12
+2025-08-28,Ana,Marcatextos,1,18.33
+2025-08-28,Jorge,Hojas blancas (500),1,93.74
+2025-08-28,Marcela,Folder carta,5,6.13
+2025-08-28,Marcela,Tijeras,6,29.15
+2025-08-28,Ana,Cuaderno profesional,6,38.74
+2025-08-28,Luis,Cuaderno profesional,5,37.78
+2025-08-29,Luis,Folder carta,5,5.91
+2025-08-29,Jorge,Mochila escolar,6,255.92
+2025-08-29,Marcela,Cuaderno profesional,6,38.8
+2025-08-29,Ana,Folder carta,2,6.14
+2025-08-29,Marcela,Tijeras,6,28.39
+2025-08-29,Jorge,Pluma azul (caja),3,57.74
+2025-08-29,Marcela,Hojas blancas (500),3,96.33
+2025-08-29,Marcela,Folder carta,5,6.12
+2025-08-29,Jorge,Lápiz HB (caja),5,42.57
+2025-08-29,Jorge,Hojas blancas (500),4,94.08
+2025-08-29,Ana,Hojas blancas (500),3,92.15
+2025-08-29,Marcela,Calculadora básica,1,121.37
+2025-08-29,Marcela,Lápiz HB (caja),1,41.49
+2025-08-29,Marcela,Tijeras,5,29.27
+2025-08-30,Luis,Folder carta,1,6.09
+2025-08-30,Luis,Cuaderno profesional,3,37.94
+2025-08-30,Luis,Marcatextos,3,18.3
+2025-08-30,Jorge,Pegamento en barra,5,14.66
+2025-08-30,Marcela,Hojas blancas (500),4,97.73
+2025-08-30,Ana,Pluma azul (caja),5,56.98
+2025-08-30,Jorge,Colores 24 pzas,1,63.24
+2025-08-30,Marcela,Tijeras,3,29.22
+2025-08-30,Ana,Pegamento en barra,2,15.07
+2025-08-30,Ana,Tijeras,6,29.06
+2025-08-30,Marcela,Tijeras,5,28.02
+2025-08-30,Luis,Cuaderno profesional,3,38.5
+2025-08-30,Ana,Folder carta,6,5.93
+2025-09-01,Ana,Folder carta,2,6.11
+2025-09-01,Luis,Folder carta,2,6.2
+2025-09-01,Ana,Marcatextos,5,18.15
+2025-09-01,Jorge,Marcatextos,6,17.58
+2025-09-01,Luis,Pluma azul (caja),4,53.94
+2025-09-01,Luis,Marcatextos,2,18.28
+2025-09-02,Marcela,Cuaderno profesional,6,39.22
+2025-09-02,Jorge,Hojas blancas (500),4,92.83
+2025-09-02,Marcela,Marcatextos,5,17.73
+2025-09-02,Luis,Colores 24 pzas,3,67.05
+2025-09-02,Jorge,Mochila escolar,5,272.8
+2025-09-03,Marcela,Pegamento en barra,2,14.79
+2025-09-03,Ana,Tijeras,6,29.07
+2025-09-03,Luis,Cuaderno profesional,3,39.74
+2025-09-03,Ana,Cuaderno profesional,3,38.97
+2025-09-03,Luis,Folder carta,6,5.83
+2025-09-03,Marcela,Folder carta,5,5.92
+2025-09-03,Luis,Folder carta,6,6.17
+2025-09-04,Ana,Colores 24 pzas,3,63.15
+2025-09-04,Marcela,Pluma azul (caja),1,54.6
+2025-09-04,Ana,Folder carta,4,6.27
+2025-09-04,Marcela,Colores 24 pzas,1,66.5
+2025-09-04,Jorge,Cuaderno profesional,2,39.5
+2025-09-04,Ana,Engrapadora,3,85.91
+2025-09-04,Ana,Folder carta,2,6.11
+2025-09-05,Ana,Calculadora básica,2,123.24
+2025-09-05,Jorge,Hojas blancas (500),4,94.47
+2025-09-05,Marcela,Tijeras,3,27.2
+2025-09-05,Marcela,Mochila escolar,1,257.11
+2025-09-05,Ana,Mochila escolar,5,270.48
+2025-09-05,Marcela,Hojas blancas (500),4,93.86
+2025-09-05,Jorge,Colores 24 pzas,5,63.51
+2025-09-05,Luis,Engrapadora,4,86.61
+2025-09-06,Marcela,Lápiz HB (caja),5,41.25
+2025-09-06,Luis,Marcatextos,6,18.24
+2025-09-06,Luis,Pluma azul (caja),2,55.73
+2025-09-06,Luis,Lápiz HB (caja),4,43.11
+2025-09-06,Luis,Engrapadora,6,89.09
+2025-09-06,Marcela,Hojas blancas (500),1,99.12
+2025-09-06,Ana,Folder carta,2,6.28
+2025-09-06,Ana,Lápiz HB (caja),3,43.7
+2025-09-06,Jorge,Hojas blancas (500),3,95.3
+2025-09-06,Marcela,Folder carta,2,6.27
+2025-09-06,Luis,Tijeras,1,27.4
+2025-09-08,Luis,Lápiz HB (caja),5,42.65
+2025-09-08,Marcela,Pluma azul (caja),1,56.37
+2025-09-08,Jorge,Colores 24 pzas,6,65.53
+2025-09-08,Jorge,Colores 24 pzas,4,64.01
+2025-09-08,Luis,Folder carta,1,5.9
+2025-09-08,Marcela,Folder carta,4,6.29
+2025-09-08,Luis,Pluma azul (caja),2,56.3
+2025-09-09,Jorge,Cuaderno profesional,5,39.68
+2025-09-09,Jorge,Folder carta,2,5.98
+2025-09-09,Jorge,Folder carta,6,6.19
+2025-09-09,Ana,Lápiz HB (caja),5,42.79
+2025-09-10,Luis,Pegamento en barra,5,15.6
+2025-09-10,Ana,Folder carta,5,6.29
+2025-09-10,Ana,Marcatextos,2,18.56
+2025-09-10,Marcela,Lápiz HB (caja),3,42.08
+2025-09-10,Ana,Folder carta,6,6.02
+2025-09-10,Jorge,Folder carta,1,5.89
+2025-09-10,Luis,Tijeras,4,27.41
+2025-09-10,Luis,Folder carta,4,6.04
+2025-09-11,Luis,Calculadora básica,4,123.24
+2025-09-11,Luis,Cuaderno profesional,6,37.85
+2025-09-11,Jorge,Tijeras,6,27.36
+2025-09-11,Jorge,Marcatextos,6,18.21
+2025-09-11,Luis,Tijeras,4,28.31
+2025-09-11,Luis,Folder carta,3,5.84
+2025-09-11,Luis,Calculadora básica,2,122.73
+2025-09-11,Ana,Pegamento en barra,4,14.76
+2025-09-12,Luis,Engrapadora,1,84.41
+2025-09-12,Ana,Hojas blancas (500),5,99.45
+2025-09-12,Jorge,Tijeras,4,27.19
+2025-09-12,Jorge,Folder carta,2,5.82
+2025-09-12,Jorge,Pluma azul (caja),4,56.25
+2025-09-13,Ana,Folder carta,2,6.11
+2025-09-13,Luis,Hojas blancas (500),1,94.26
+2025-09-13,Marcela,Pluma azul (caja),1,53.59
+2025-09-13,Marcela,Pluma azul (caja),3,53.49
+2025-09-13,Jorge,Hojas blancas (500),2,92.52
+2025-09-13,Luis,Pluma azul (caja),4,54.6
+2025-09-13,Ana,Tijeras,1,27.97
+2025-09-13,Jorge,Tijeras,1,27.88
+2025-09-13,Ana,Tijeras,3,29.05
+2025-09-15,Jorge,Pegamento en barra,5,14.95
+2025-09-15,Ana,Pluma azul (caja),1,54.27
+2025-09-15,Ana,Calculadora básica,4,125.8
+2025-09-15,Marcela,Tijeras,4,28.51
+2025-09-15,Marcela,Mochila escolar,2,258.78
+2025-09-15,Jorge,Mochila escolar,4,262.53
+2025-09-16,Luis,Pegamento en barra,6,15.61
+2025-09-16,Ana,Lápiz HB (caja),1,41.39
+2025-09-16,Luis,Folder carta,5,6.2
+2025-09-16,Marcela,Engrapadora,3,85.27
+2025-09-16,Ana,Calculadora básica,6,122.52
+2025-09-16,Ana,Pluma azul (caja),3,54.59
+2025-09-16,Ana,Lápiz HB (caja),1,42.59
+2025-09-17,Ana,Tijeras,2,28.54
+2025-09-17,Jorge,Pluma azul (caja),4,57.02
+2025-09-17,Jorge,Tijeras,2,28.61
+2025-09-17,Marcela,Mochila escolar,4,270.75
+2025-09-17,Ana,Tijeras,5,28.09
+2025-09-17,Marcela,Lápiz HB (caja),5,43.18
+2025-09-18,Marcela,Folder carta,3,5.92
+2025-09-18,Ana,Cuaderno profesional,3,37.31
+2025-09-18,Luis,Engrapadora,5,86.71
+2025-09-18,Ana,Mochila escolar,3,256.1
+2025-09-18,Ana,Colores 24 pzas,3,64.69
+2025-09-19,Marcela,Pluma azul (caja),2,55.34
+2025-09-19,Marcela,Folder carta,1,5.9
+2025-09-19,Jorge,Tijeras,5,29.21
+2025-09-19,Luis,Cuaderno profesional,2,38.33
+2025-09-19,Marcela,Marcatextos,3,18.16
+2025-09-20,Luis,Pluma azul (caja),2,57.19
+2025-09-20,Ana,Tijeras,1,28.19
+2025-09-20,Ana,Lápiz HB (caja),3,40.89
+2025-09-20,Marcela,Folder carta,1,5.84
+2025-09-20,Luis,Calculadora básica,3,119.4
+2025-09-20,Marcela,Pluma azul (caja),4,54.61
+2025-09-20,Luis,Colores 24 pzas,3,64.47
+2025-09-20,Ana,Cuaderno profesional,2,39.77
+2025-09-22,Marcela,Lápiz HB (caja),5,43.91
+2025-09-22,Marcela,Lápiz HB (caja),5,40.98
+2025-09-22,Jorge,Folder carta,6,5.88
+2025-09-22,Ana,Cuaderno profesional,4,38.03
+2025-09-23,Jorge,Marcatextos,5,18.47
+2025-09-23,Luis,Marcatextos,6,17.94
+2025-09-23,Ana,Tijeras,4,28.97
+2025-09-23,Jorge,Calculadora básica,1,117.29
+2025-09-23,Jorge,Folder carta,4,6.15
+2025-09-23,Marcela,Pluma azul (caja),3,54.33
+2025-09-24,Marcela,Colores 24 pzas,4,67.15
+2025-09-24,Ana,Folder carta,3,5.85
+2025-09-24,Marcela,Folder carta,3,6.23
+2025-09-24,Ana,Mochila escolar,4,254.85
+2025-09-25,Marcela,Pegamento en barra,5,15.51
+2025-09-25,Jorge,Colores 24 pzas,4,67.17
+2025-09-25,Luis,Calculadora básica,5,118.69
+2025-09-25,Ana,Pluma azul (caja),3,55.47
+2025-09-25,Jorge,Pluma azul (caja),4,56.4
+2025-09-25,Luis,Calculadora básica,2,119.69
+2025-09-25,Jorge,Colores 24 pzas,1,63.46
+2025-09-25,Ana,Calculadora básica,4,120.84
+2025-09-26,Jorge,Cuaderno profesional,3,37.19
+2025-09-26,Ana,Folder carta,2,6.14
+2025-09-26,Ana,Pegamento en barra,2,15.61
+2025-09-26,Marcela,Colores 24 pzas,4,65.41
+2025-09-26,Luis,Mochila escolar,6,261.5
+2025-09-26,Marcela,Pegamento en barra,4,14.91
+2025-09-26,Ana,Colores 24 pzas,5,67.81
+2025-09-26,Jorge,Cuaderno profesional,2,39.86
+2025-09-26,Ana,Pegamento en barra,1,14.62
+2025-09-27,Marcela,Colores 24 pzas,1,67.32
+2025-09-27,Luis,Pegamento en barra,4,15.59
+2025-09-27,Marcela,Colores 24 pzas,6,65.1
+2025-09-27,Luis,Marcatextos,6,18.01
+2025-09-27,Jorge,Pluma azul (caja),3,53.96
+2025-09-27,Luis,Pegamento en barra,2,14.74
+2025-09-27,Luis,Cuaderno profesional,6,38.83
+2025-09-27,Luis,Hojas blancas (500),1,97.15
+2025-09-27,Jorge,Pluma azul (caja),6,56.9
+2025-09-27,Luis,Mochila escolar,4,261.05
+2025-09-27,Jorge,Folder carta,4,6.08
+2025-09-29,Luis,Mochila escolar,6,264.22
+2025-09-29,Marcela,Folder carta,1,6.02
+2025-09-29,Marcela,Engrapadora,1,86.31
+2025-09-29,Ana,Calculadora básica,2,125.63
+2025-09-29,Marcela,Tijeras,4,28.34
+2025-09-29,Ana,Folder carta,2,6.07
+2025-09-30,Ana,Folder carta,6,6.18
+2025-09-30,Marcela,Mochila escolar,5,268.8
+2025-09-30,Ana,Cuaderno profesional,4,37.9
+2025-09-30,Marcela,Folder carta,4,6.25
+2025-09-30,Marcela,Marcatextos,3,18.87
+2025-09-30,Marcela,Pluma azul (caja),6,56.41
+2025-09-30,Jorge,Tijeras,5,27.74
+2025-10-01,Ana,Engrapadora,3,87.95
+2025-10-01,Ana,Folder carta,3,5.88
+2025-10-01,Marcela,Lápiz HB (caja),3,42.81
+2025-10-01,Luis,Cuaderno profesional,5,37.2
+2025-10-01,Marcela,Tijeras,2,28.64
+2025-10-02,Jorge,Lápiz HB (caja),2,43.09
+2025-10-02,Marcela,Tijeras,1,29.09
+2025-10-02,Luis,Engrapadora,4,86.5
+2025-10-02,Jorge,Tijeras,2,28.09
+2025-10-02,Luis,Colores 24 pzas,2,66.83
+2025-10-03,Ana,Cuaderno profesional,1,37.66
+2025-10-03,Marcela,Pluma azul (caja),4,55.1
+2025-10-03,Luis,Tijeras,4,28.85
+2025-10-04,Marcela,Colores 24 pzas,2,65.08
+2025-10-04,Marcela,Folder carta,4,6.03
+2025-10-04,Ana,Marcatextos,1,17.91
+2025-10-04,Jorge,Hojas blancas (500),5,96.99
+2025-10-06,Ana,Marcatextos,3,17.84
+2025-10-06,Luis,Colores 24 pzas,6,65.08
+2025-10-06,Marcela,Colores 24 pzas,6,67.06
+2025-10-06,Ana,Colores 24 pzas,6,63.99
+2025-10-06,Jorge,Cuaderno profesional,1,37.07
+2025-10-06,Marcela,Folder carta,2,6.15
+2025-10-06,Ana,Tijeras,1,27.72
+2025-10-07,Luis,Mochila escolar,5,253.38
+2025-10-07,Ana,Mochila escolar,1,266.93
+2025-10-07,Luis,Pegamento en barra,1,14.71
+2025-10-07,Jorge,Colores 24 pzas,6,64.37
+2025-10-08,Jorge,Hojas blancas (500),6,94.25
+2025-10-08,Marcela,Hojas blancas (500),3,98.0
+2025-10-08,Ana,Pluma azul (caja),4,53.68
+2025-10-08,Marcela,Marcatextos,3,18.89
+2025-10-08,Luis,Pluma azul (caja),5,53.66
+2025-10-08,Ana,Marcatextos,2,18.39
+2025-10-08,Ana,Folder carta,4,6.03
+2025-10-09,Ana,Colores 24 pzas,1,63.59
+2025-10-09,Jorge,Calculadora básica,1,118.81
+2025-10-09,Ana,Hojas blancas (500),1,93.28
+2025-10-09,Marcela,Colores 24 pzas,4,64.44
+2025-10-10,Jorge,Hojas blancas (500),4,95.88
+2025-10-10,Ana,Pegamento en barra,5,15.49
+2025-10-10,Jorge,Pluma azul (caja),1,55.04
+2025-10-10,Marcela,Calculadora básica,3,125.38
+2025-10-11,Ana,Colores 24 pzas,3,65.13
+2025-10-11,Ana,Folder carta,4,6.28
+2025-10-11,Luis,Tijeras,2,27.81
+2025-10-11,Luis,Folder carta,3,6.28
+2025-10-13,Ana,Mochila escolar,6,259.67
+2025-10-13,Ana,Folder carta,2,5.91
+2025-10-13,Luis,Cuaderno profesional,4,39.89
+2025-10-13,Marcela,Marcatextos,4,18.6
+2025-10-14,Jorge,Folder carta,1,6.22
+2025-10-14,Ana,Cuaderno profesional,4,37.03
+2025-10-15,Luis,Colores 24 pzas,6,65.43
+2025-10-15,Ana,Calculadora básica,6,125.28
+2025-10-15,Jorge,Pluma azul (caja),5,56.23
+2025-10-15,Luis,Cuaderno profesional,1,38.99
+2025-10-15,Marcela,Pluma azul (caja),1,53.57
+2025-10-15,Ana,Folder carta,1,5.9
+2025-10-15,Luis,Cuaderno profesional,1,38.67
+2025-10-16,Jorge,Pegamento en barra,3,15.06
+2025-10-16,Luis,Pluma azul (caja),3,56.36
+2025-10-16,Ana,Pegamento en barra,5,15.5
+2025-10-16,Marcela,Pluma azul (caja),2,53.63
+2025-10-16,Marcela,Tijeras,5,27.54
+2025-10-16,Ana,Pluma azul (caja),2,54.42
+2025-10-16,Jorge,Cuaderno profesional,2,39.44
+2025-10-17,Ana,Cuaderno profesional,6,37.41
+2025-10-17,Jorge,Colores 24 pzas,6,67.66
+2025-10-17,Luis,Pegamento en barra,2,15.48
+2025-10-17,Jorge,Pluma azul (caja),4,54.54
+2025-10-17,Ana,Pluma azul (caja),5,54.12
+2025-10-17,Ana,Pluma azul (caja),6,55.55
+2025-10-17,Jorge,Pegamento en barra,1,14.91
+2025-10-18,Ana,Folder carta,5,5.91
+2025-10-18,Luis,Marcatextos,4,18.56
+2025-10-18,Marcela,Tijeras,1,28.64
+2025-10-18,Jorge,Pluma azul (caja),4,56.86
+2025-10-18,Ana,Pluma azul (caja),1,56.3
+2025-10-20,Jorge,Folder carta,1,5.98
+2025-10-20,Luis,Cuaderno profesional,2,37.02
+2025-10-20,Ana,Tijeras,1,28.25
+2025-10-20,Marcela,Hojas blancas (500),4,97.63
+2025-10-21,Marcela,Pluma azul (caja),2,56.33
+2025-10-21,Ana,Tijeras,2,27.89
+2025-10-21,Jorge,Tijeras,2,29.11
+2025-10-21,Ana,Cuaderno profesional,4,38.64
+2025-10-22,Luis,Folder carta,4,6.01
+2025-10-22,Marcela,Colores 24 pzas,2,66.34
+2025-10-22,Ana,Marcatextos,3,17.51
+2025-10-22,Jorge,Pluma azul (caja),4,57.1
+2025-10-22,Marcela,Pluma azul (caja),5,54.86
+2025-10-22,Luis,Pluma azul (caja),5,56.85
+2025-10-22,Ana,Engrapadora,4,88.26
+2025-10-23,Luis,Pegamento en barra,5,15.14
+2025-10-23,Ana,Folder carta,6,6.04
+2025-10-23,Luis,Folder carta,3,6.24
+2025-10-23,Luis,Folder carta,5,5.93
+2025-10-23,Ana,Hojas blancas (500),1,95.33
+2025-10-23,Ana,Engrapadora,4,87.44
+2025-10-23,Ana,Folder carta,4,6.05
+2025-10-24,Jorge,Tijeras,2,28.71
+2025-10-24,Ana,Pluma azul (caja),1,54.65
+2025-10-24,Jorge,Folder carta,5,5.97
+2025-10-24,Jorge,Tijeras,4,27.21
+2025-10-25,Jorge,Tijeras,2,29.12
+2025-10-25,Jorge,Tijeras,6,27.99
+2025-10-25,Ana,Mochila escolar,4,270.1
+2025-10-25,Ana,Hojas blancas (500),3,94.68
+2025-10-25,Luis,Folder carta,6,5.95
+2025-10-27,Marcela,Tijeras,1,27.28
+2025-10-27,Ana,Cuaderno profesional,3,37.97
+2025-10-27,Ana,Marcatextos,5,18.39
+2025-10-27,Marcela,Colores 24 pzas,2,64.11
+2025-10-27,Luis,Folder carta,6,6.13
+2025-10-27,Marcela,Tijeras,5,27.88
+2025-10-27,Ana,Colores 24 pzas,3,64.49
+2025-10-28,Ana,Marcatextos,4,18.16
+2025-10-28,Marcela,Colores 24 pzas,4,66.58
+2025-10-28,Ana,Mochila escolar,2,268.84
+2025-10-28,Ana,Hojas blancas (500),4,95.63
+2025-10-28,Ana,Hojas blancas (500),1,94.34
+2025-10-28,Luis,Pluma azul (caja),4,53.84
+2025-10-29,Jorge,Hojas blancas (500),6,92.32
+2025-10-29,Marcela,Folder carta,4,5.88
+2025-10-29,Marcela,Folder carta,2,6.13
+2025-10-29,Luis,Cuaderno profesional,5,39.51
+2025-10-29,Marcela,Colores 24 pzas,6,65.19
+2025-10-29,Jorge,Colores 24 pzas,4,64.75
+2025-10-30,Marcela,Lápiz HB (caja),2,41.18
+2025-10-30,Marcela,Tijeras,3,27.67
+2025-10-30,Marcela,Tijeras,3,27.27
+2025-10-30,Luis,Folder carta,6,5.9
+2025-10-30,Luis,Folder carta,6,5.91
+2025-10-30,Luis,Colores 24 pzas,2,66.52
+2025-10-31,Marcela,Lápiz HB (caja),3,41.16
+2025-10-31,Ana,Pluma azul (caja),6,55.82
+2025-10-31,Marcela,Lápiz HB (caja),4,41.9
+2025-10-31,Marcela,Folder carta,1,5.9
+2025-10-31,Jorge,Hojas blancas (500),2,95.22
+2025-11-01,Luis,Hojas blancas (500),1,99.2
+2025-11-01,Marcela,Engrapadora,6,86.16
+2025-11-01,Marcela,Colores 24 pzas,5,65.51
+2025-11-01,Jorge,Colores 24 pzas,3,67.21
+2025-11-01,Ana,Colores 24 pzas,2,66.85
+2025-11-03,Luis,Cuaderno profesional,4,38.74
+2025-11-03,Luis,Marcatextos,5,17.93
+2025-11-03,Marcela,Folder carta,2,6.2
+2025-11-03,Jorge,Cuaderno profesional,6,38.5
+2025-11-03,Jorge,Colores 24 pzas,2,63.5
+2025-11-04,Ana,Folder carta,6,6.11
+2025-11-04,Jorge,Marcatextos,3,17.67
+2025-11-04,Marcela,Marcatextos,3,17.48
+2025-11-04,Ana,Lápiz HB (caja),2,42.24
+2025-11-05,Marcela,Engrapadora,2,87.92
+2025-11-05,Jorge,Pegamento en barra,6,15.71
+2025-11-05,Ana,Hojas blancas (500),2,93.21
+2025-11-05,Marcela,Pluma azul (caja),1,55.44
+2025-11-05,Jorge,Hojas blancas (500),1,96.64
+2025-11-06,Marcela,Cuaderno profesional,4,38.8
+2025-11-06,Luis,Pluma azul (caja),2,55.38
+2025-11-06,Jorge,Pluma azul (caja),1,55.03
+2025-11-06,Marcela,Pegamento en barra,4,14.91
+2025-11-07,Marcela,Cuaderno profesional,3,36.87
+2025-11-07,Jorge,Hojas blancas (500),1,98.49
+2025-11-07,Jorge,Colores 24 pzas,2,67.69
+2025-11-07,Luis,Folder carta,1,6.15
+2025-11-08,Ana,Cuaderno profesional,5,37.7
+2025-11-08,Jorge,Tijeras,3,28.46
+2025-11-08,Ana,Mochila escolar,3,262.1
+2025-11-08,Marcela,Folder carta,2,6.1
+2025-11-10,Marcela,Folder carta,2,6.15
+2025-11-10,Marcela,Cuaderno profesional,1,37.96
+2025-11-10,Ana,Lápiz HB (caja),5,42.52
+2025-11-10,Ana,Pluma azul (caja),5,56.11
+2025-11-11,Marcela,Tijeras,6,28.38
+2025-11-11,Marcela,Tijeras,1,27.77
+2025-11-11,Luis,Folder carta,1,5.99
+2025-11-11,Jorge,Pluma azul (caja),4,54.59
+2025-11-11,Ana,Marcatextos,2,18.77
+2025-11-12,Ana,Pluma azul (caja),4,57.3
+2025-11-12,Luis,Folder carta,1,5.86
+2025-11-12,Marcela,Folder carta,2,5.97
+2025-11-12,Marcela,Pegamento en barra,2,15.62
+2025-11-12,Ana,Colores 24 pzas,2,63.2
+2025-11-12,Luis,Pluma azul (caja),3,56.4
+2025-11-13,Ana,Pluma azul (caja),4,53.92
+2025-11-13,Ana,Colores 24 pzas,1,67.13
+2025-11-13,Ana,Tijeras,2,28.86
+2025-11-13,Ana,Cuaderno profesional,4,39.27
+2025-11-13,Ana,Cuaderno profesional,3,37.63
+2025-11-13,Ana,Colores 24 pzas,5,66.97
+2025-11-14,Ana,Pluma azul (caja),2,54.9
+2025-11-14,Marcela,Pegamento en barra,3,15.68
+2025-11-14,Luis,Pluma azul (caja),5,55.55
+2025-11-14,Ana,Calculadora básica,5,117.35
+2025-11-14,Marcela,Pluma azul (caja),2,54.19
+2025-11-14,Ana,Hojas blancas (500),2,96.23
+2025-11-15,Jorge,Hojas blancas (500),3,98.62
+2025-11-15,Ana,Colores 24 pzas,2,64.01
+2025-11-15,Jorge,Pegamento en barra,2,15.73
+2025-11-15,Marcela,Folder carta,1,6.02
+2025-11-15,Jorge,Folder carta,3,6.07
+2025-11-15,Ana,Colores 24 pzas,1,65.95
+2025-11-15,Marcela,Marcatextos,4,17.63
+2025-11-15,Jorge,Mochila escolar,2,258.69
+2025-11-17,Ana,Pegamento en barra,4,14.78
+2025-11-17,Ana,Hojas blancas (500),6,94.94
+2025-11-17,Jorge,Folder carta,5,5.87
+2025-11-17,Luis,Colores 24 pzas,4,63.49
+2025-11-18,Ana,Folder carta,6,6.1
+2025-11-18,Ana,Hojas blancas (500),3,99.58
+2025-11-18,Jorge,Engrapadora,1,84.75
+2025-11-18,Jorge,Pluma azul (caja),3,55.22
+2025-11-18,Marcela,Tijeras,6,28.88
+2025-11-19,Jorge,Colores 24 pzas,5,67.99
+2025-11-19,Ana,Lápiz HB (caja),1,43.32
+2025-11-19,Luis,Lápiz HB (caja),1,42.41
+2025-11-19,Ana,Cuaderno profesional,4,37.02
+2025-11-19,Jorge,Colores 24 pzas,5,68.1
+2025-11-19,Ana,Colores 24 pzas,1,63.84
+2025-11-20,Jorge,Colores 24 pzas,4,65.75
+2025-11-20,Jorge,Pluma azul (caja),5,56.26
+2025-11-20,Ana,Lápiz HB (caja),1,41.89
+2025-11-20,Ana,Engrapadora,4,88.43
+2025-11-20,Jorge,Folder carta,4,6.23
+2025-11-21,Luis,Colores 24 pzas,4,67.1
+2025-11-21,Jorge,Folder carta,4,5.97
+2025-11-21,Jorge,Tijeras,6,28.43
+2025-11-21,Jorge,Folder carta,4,6.08
+2025-11-21,Ana,Calculadora básica,4,117.9
+2025-11-21,Jorge,Lápiz HB (caja),5,42.73
+2025-11-22,Marcela,Colores 24 pzas,3,67.04
+2025-11-22,Luis,Cuaderno profesional,3,38.66
+2025-11-22,Ana,Marcatextos,6,18.53
+2025-11-22,Marcela,Marcatextos,3,17.6
+2025-11-22,Luis,Folder carta,2,5.85
+2025-11-24,Marcela,Cuaderno profesional,1,38.95
+2025-11-24,Marcela,Marcatextos,1,17.49
+2025-11-24,Jorge,Folder carta,3,6.23
+2025-11-24,Ana,Cuaderno profesional,3,38.29
+2025-11-24,Ana,Marcatextos,4,18.02
+2025-11-25,Marcela,Cuaderno profesional,4,38.91
+2025-11-25,Marcela,Folder carta,2,6.19
+2025-11-25,Jorge,Mochila escolar,2,259.76
+2025-11-25,Ana,Folder carta,5,6.23
+2025-11-25,Marcela,Pluma azul (caja),5,54.52
+2025-11-25,Ana,Folder carta,6,5.93
+2025-11-26,Jorge,Marcatextos,4,17.56
+2025-11-26,Marcela,Pluma azul (caja),5,56.85
+2025-11-26,Marcela,Pegamento en barra,2,15.07
+2025-11-26,Jorge,Folder carta,6,5.94
+2025-11-26,Ana,Tijeras,6,27.56
+2025-11-27,Jorge,Colores 24 pzas,2,67.54
+2025-11-27,Jorge,Colores 24 pzas,3,67.33
+2025-11-27,Jorge,Hojas blancas (500),5,96.2
+2025-11-27,Luis,Tijeras,3,27.29
+2025-11-27,Marcela,Folder carta,4,5.94
+2025-11-28,Jorge,Hojas blancas (500),3,96.97
+2025-11-28,Marcela,Pegamento en barra,6,15.33
+2025-11-28,Ana,Mochila escolar,2,260.64
+2025-11-29,Marcela,Pluma azul (caja),4,54.43
+2025-11-29,Jorge,Folder carta,6,6.3
+2025-11-29,Marcela,Hojas blancas (500),2,93.69
+2025-11-29,Marcela,Cuaderno profesional,6,39.26
+2025-11-29,Ana,Folder carta,6,6.13
+2025-11-29,Ana,Folder carta,3,5.83
+2025-12-01,Marcela,Hojas blancas (500),6,95.24
+2025-12-01,Luis,Colores 24 pzas,2,63.52
+2025-12-01,Ana,Cuaderno profesional,5,39.09
+2025-12-02,Marcela,Colores 24 pzas,4,66.07
+2025-12-02,Ana,Hojas blancas (500),3,93.96
+2025-12-02,Jorge,Marcatextos,6,18.3
+2025-12-03,Luis,Pluma azul (caja),3,53.82
+2025-12-03,Ana,Folder carta,4,5.94
+2025-12-03,Ana,Folder carta,3,6.16
+2025-12-03,Luis,Folder carta,3,6.05
+2025-12-04,Marcela,Pegamento en barra,4,15.67
+2025-12-04,Ana,Colores 24 pzas,6,67.32
+2025-12-05,Ana,Pegamento en barra,6,15.34
+2025-12-05,Marcela,Hojas blancas (500),5,97.25
+2025-12-05,Marcela,Marcatextos,6,18.38
+2025-12-05,Jorge,Pluma azul (caja),4,57.16
+2025-12-05,Marcela,Cuaderno profesional,3,39.78
+2025-12-05,Luis,Cuaderno profesional,3,39.36
+2025-12-06,Jorge,Pluma azul (caja),6,57.27
+2025-12-06,Jorge,Lápiz HB (caja),1,43.47
+2025-12-06,Jorge,Lápiz HB (caja),4,41.01
+2025-12-06,Marcela,Tijeras,6,29.24
+2025-12-08,Marcela,Cuaderno profesional,5,37.35
+2025-12-08,Marcela,Cuaderno profesional,4,38.14
+2025-12-09,Luis,Colores 24 pzas,6,67.01
+2025-12-09,Ana,Folder carta,4,6.13
+2025-12-09,Ana,Pluma azul (caja),1,54.69
+2025-12-09,Luis,Pluma azul (caja),5,55.62
+2025-12-09,Marcela,Colores 24 pzas,4,67.17
+2025-12-09,Marcela,Folder carta,2,6.17
+2025-12-10,Jorge,Tijeras,3,27.61
+2025-12-10,Luis,Pluma azul (caja),1,57.21
+2025-12-10,Luis,Hojas blancas (500),1,99.17
+2025-12-10,Luis,Engrapadora,1,83.8
+2025-12-11,Marcela,Folder carta,2,6.03
+2025-12-11,Ana,Cuaderno profesional,1,37.98
+2025-12-12,Jorge,Hojas blancas (500),1,95.6
+2025-12-12,Marcela,Pluma azul (caja),3,54.24
+2025-12-12,Jorge,Tijeras,2,28.02
+2025-12-12,Marcela,Mochila escolar,6,272.9
+2025-12-13,Jorge,Colores 24 pzas,2,65.23
+2025-12-13,Luis,Cuaderno profesional,5,39.83
+2025-12-13,Jorge,Folder carta,1,5.94
+2025-12-15,Luis,Marcatextos,6,18.46
+2025-12-15,Marcela,Marcatextos,1,18.07
+2025-12-15,Marcela,Cuaderno profesional,2,37.04
+2025-12-15,Ana,Folder carta,1,5.99
+2025-12-15,Marcela,Lápiz HB (caja),4,42.82
+2025-12-16,Ana,Colores 24 pzas,5,63.74
+2025-12-16,Jorge,Pluma azul (caja),3,54.1
+2025-12-16,Marcela,Pegamento en barra,6,14.71
+2025-12-16,Ana,Folder carta,3,5.89
+2025-12-16,Marcela,Cuaderno profesional,6,37.25
+2025-12-17,Marcela,Hojas blancas (500),5,94.15
+2025-12-17,Marcela,Lápiz HB (caja),6,43.74
+2025-12-17,Luis,Engrapadora,5,87.64
+2025-12-17,Jorge,Pegamento en barra,1,15.34
+2025-12-18,Luis,Pluma azul (caja),1,53.59
+2025-12-18,Jorge,Folder carta,4,5.9
+2025-12-18,Jorge,Cuaderno profesional,1,39.58
+2025-12-18,Jorge,Folder carta,4,6.29
+2025-12-18,Luis,Folder carta,1,6.23
+2025-12-19,Marcela,Lápiz HB (caja),5,43.55
+2025-12-19,Ana,Hojas blancas (500),5,96.6
+2025-12-19,Ana,Tijeras,2,27.56
+2025-12-19,Marcela,Tijeras,1,28.68
+2025-12-20,Ana,Lápiz HB (caja),4,44.04
+2025-12-20,Ana,Marcatextos,3,18.8
+2025-12-20,Jorge,Pluma azul (caja),4,53.71
+2025-12-20,Ana,Mochila escolar,3,257.8
+2025-12-20,Jorge,Engrapadora,3,86.91
+2025-12-22,Luis,Hojas blancas (500),2,98.21
+2025-12-22,Marcela,Pegamento en barra,3,15.51
+2025-12-22,Jorge,Tijeras,1,28.83
+2025-12-22,Jorge,Marcatextos,1,17.72
+2025-12-22,Jorge,Cuaderno profesional,4,37.49
+2025-12-22,Luis,Lápiz HB (caja),1,43.27
+2025-12-22,Marcela,Lápiz HB (caja),6,43.43
+2025-12-22,Ana,Mochila escolar,3,259.67
+2025-12-22,Jorge,Folder carta,4,6.06
+2025-12-23,Ana,Lápiz HB (caja),4,42.76
+2025-12-23,Jorge,Pegamento en barra,6,15.29
+2025-12-23,Marcela,Folder carta,4,5.84
+2025-12-24,Ana,Colores 24 pzas,3,67.89
+2025-12-24,Jorge,Folder carta,3,5.86
+2025-12-24,Marcela,Pluma azul (caja),2,53.91
+2025-12-24,Ana,Folder carta,5,5.96
+2025-12-25,Ana,Cuaderno profesional,5,37.0
+2025-12-25,Marcela,Folder carta,3,5.87
+2025-12-25,Ana,Lápiz HB (caja),1,41.01
+2025-12-26,Ana,Tijeras,1,29.05
+2025-12-26,Marcela,Folder carta,5,6.16
+2025-12-26,Jorge,Tijeras,5,28.86
+2025-12-26,Luis,Pegamento en barra,2,14.96
+2025-12-27,Marcela,Pluma azul (caja),6,56.64
+2025-12-27,Ana,Cuaderno profesional,4,38.48
+2025-12-27,Jorge,Cuaderno profesional,4,37.38
+2025-12-29,Jorge,Engrapadora,3,86.54
+2025-12-29,Marcela,Mochila escolar,6,272.46
+2025-12-29,Jorge,Colores 24 pzas,3,66.64
+2025-12-29,Luis,Cuaderno profesional,1,37.27
+2025-12-30,Luis,Pegamento en barra,1,15.39
+2025-12-30,Luis,Pluma azul (caja),4,56.2
+2025-12-31,Jorge,Folder carta,2,5.86
+2025-12-31,Luis,Folder carta,2,5.83
+2025-12-31,Jorge,Tijeras,4,28.16
+2025-12-31,Luis,Cuaderno profesional,2,38.23
+2025-12-31,Jorge,Lápiz HB (caja),1,43.53
+2025-12-31,Jorge,Marcatextos,4,17.61
+fecha-mala,Ana,Tijeras,2,28
+2025-03-10,Luis,Folder carta,-1,6
+2025-03-11,,Marcatextos,1,18
