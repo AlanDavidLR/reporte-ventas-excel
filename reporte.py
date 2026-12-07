@@ -137,7 +137,7 @@ def construir_excel(df, salida, titulo="Reporte de ventas"):
             ws.write(f"{col}4", nombre, f_kpi_t)
             ws.write(f"{col}5", valor, fmt)
         ws.write("B7", "Mejor mes", f_kpi_t)
-        ws.write("B8", f"{r['mejor_mes'][0]}  ({r['mejor_mes'][1]:,.0f})", f_kpi_s)
+        ws.write("B8", f"{r['mejor_mes'][0]}  (${r['mejor_mes'][1]:,.0f})", f_kpi_s)
         ws.write("C7", "Producto estrella", f_kpi_t)
         ws.write("C8", r["mejor_producto"][0], f_kpi_s)
         ws.write("E7", "Mejor vendedor", f_kpi_t)
